@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <title>Degustazione Prodotto | Gastronomia Cuochi per caso</title>
+        <link rel="icon" href="assets/img/icone/favicon.svg" type="image/svg+xml">
+
+        <meta name="description" content="[NomeProdottoKey], assapora i piaceri di Cuochi per Caso: scopri sapori unici e prenota la tua esperienza gastronomica!">
+        <meta name="keywords" content="Cuochi per Caso, gastronomia, degustazione, piatto, [NomeProdottoKey]">
+        <meta name="author" content="Cuochi per Caso, Nicolò Bolzon, Gabriele Isacco Magnelli">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="assets/css/print.css" media="print">
+        <link rel="stylesheet" href="assets/css/desktop.css" media="screen">
+        <link rel="stylesheet" href="assets/css/mobile.css" media="screen and (max-width: 767px)">
+
+        <!--JS-->
+        <script src="assets/js/toggle.js"></script>
+        <script async src="assets/js/degustazione.js"></script>
+
+        <!-- FONT -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header class="hidden_header">
+            <nav class="navigation" aria-label="Aiuti alla navigazione">
+                <ul>
+                    <li><a href="#content" class="a_navigation">Vai al contenuto</a></li>
+                    <li><a href="#breadcrumb" class="a_navigation">Dove ti trovi</a></li>
+                    <li><a href="#menu" class="a_navigation">Vai al menu</a></li>
+                    <li><a href="#description" class="a_navigation">Vai alle informazioni sulla degustazione</a></li>
+                    <li><a href="#reserve-this-degustazione" class="a_navigation">Vai al <span lang="en">form</span> di prenotazione degustazione</a></li>
+                </ul>
+            </nav>
+
+            <nav id="return" class="navbar_top" aria-label="Menu di navigazione">
+                
+                <h2 class="hidden logo-accessibile">Cuochi per Caso</h2>
+                
+                <button id="menu-button" aria-label="Comprimi o espandi il menu di navigazione" data-hidden="false" aria-expanded="false">
+                    <span class="menu-button-1" aria-hidden="true"></span>
+                    <span class="menu-button-2" aria-hidden="true"></span>
+                    <span class="menu-button-3" aria-hidden="true"></span>
+                </button>
+
+                <ul id="menu">
+                    <li><a href="index.php"><span lang="en">Home</span></a></li>
+                    <li><a href="chisiamo.php">Chi siamo</a></li>
+                    <li><a href="prodotti.php">Prodotti</a></li>
+                    <li><a href="degustazioni.php">Degustazioni</a></li>
+                    <li>[to-profile]</li>
+                </ul>
+            </nav>
+
+            <nav id="breadcrumb" aria-label="Breadcrumb">
+                <p>Ti trovi in: <a href="degustazioni.php">Degustazioni</a> &gt; [Nome Prodotto]</p>
+            </nav>
+
+            <h1 class="header_text">Cuochi per Caso</h1>
+            <h2 class="header_text">La tua Gastronomia di fiducia</h2>
+                
+        </header>
+
+        <main class="singledegustazione_main" id="content">
+            <article class="singledegustazione">
+                <div class="singledegustazione-img">
+                    [IMMAGINE]
+                </div>
+
+                <div class="singledegustazione-descrizione" id="description">
+                    <div class="singledegustazione-intestazione">
+                        <h2>[Nome Prodotto]</h2>
+                    </div>
+                    <hr class="section-singledegustazione">
+
+                    <p>[DESCRIZIONE]</p>
+                        
+                    <dl class="degustazione-dettagli">
+                        <div class="row">
+                            <dt class="degustazione-persone">Disponibilit&agrave;</dt>
+                            <dd>Disponibile per <span class="degustazione-bold">[Numero_Persone]</span> Persone</dd>
+                        </div>
+                        <div class="row">
+                            <dt class="degustazione-prenotazione">Prenotazioni</dt>
+                            <dd>Prenotabile dal <span class="degustazione-bold">[Data_Inizio]</span> al <span class="degustazione-bold">[Data_Fine]</span></dd>
+                        </div>
+                        <div class="row">
+                            <dt class="degustazione-prezzo">Prezzo</dt>
+                            <dd class="prodotto-prezzo-testo">[Prezzo] </dd>
+                        </div>
+                        <div class="row">
+                        <dt class="degustazione-prodotto">Dettagli Prodotto</dt>
+                            <dd>
+                                <div class="button-container" id="degustazione-visualprodotto">
+                                    <a href="[PRODOTTO]" class="bottoni-rossi">Visualizza Prodotto</a>
+                                </div>
+                            </dd>
+                        </div>
+                    </dl>
+                </div> 
+
+                <hr class="section-divider section-singleproduct">
+                    
+                <h3 class="no-print left" id="reserve-this-degustazione">Prenota Questa Degustazione</h3>
+
+                <p class="print-avviso-form hidden_testo" aria-hidden="true">Prenotazioni sono disponibili nella pagina "Degustazione" previa autenticazione (non visibile in stampa).</p>
+
+                <p class="degustazione-nondisponibile" id="degustazione-singola">Prenotazione non disponibile!</p>
+                [FORM PRENOTAZIONE]                
+
+            </article>
+        </main>
+
+        <footer>
+            <p class="torna-su"><a href="#return">Torna su</a></p>
+
+            <p>
+                <a href="https://validator.w3.org/check?uri=referer">
+                    <img src="assets/img/loghi/html5.png" alt="HTML5 Valido!">
+                </a>
+            </p>
+            
+            <p>&copy; 2025 Gastronomia Cuochi per Caso - Tutti i diritti sono riservati</p>
+
+            <p>
+                <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                    <img src="assets/img/loghi/css.png" alt="CSS Valido!">
+                </a>
+            </p>
+
+            <p class="new-line">Le immagini presenti su questo sito sono state generate con l'aiuto di intelligenza artificiale.</p>
+        </footer>
+    </body>
+</html>

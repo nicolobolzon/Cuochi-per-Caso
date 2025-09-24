@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <title>Prodotto | Gastronomia Cuochi per caso</title>
+        <link rel="icon" href="assets/img/icone/favicon.svg" type="image/svg+xml">
+
+        <meta name="description" content="Preparati a gustare il prodotto [NomeProdottoKey]! Su Cuochi per Caso ogni morso è un'avventura gastronomica.">
+        <meta name="keywords" content="Cuochi per Caso, gastronomia, piatto, [NomeProdottoKey], [Categoria], prodotto, valutazione, prezzo, recensioni">
+        <meta name="author" content="Cuochi per Caso, Nicolò Bolzon, Gabriele Isacco Magnelli">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="assets/css/print.css" media="print">
+        <link rel="stylesheet" href="assets/css/desktop.css" media="screen ">
+        <link rel="stylesheet" href="assets/css/mobile.css" media="screen and (max-width: 767px)">
+
+        <!--JS-->
+        <script async src="assets/js/prodotto.js"></script>
+        <script src="assets/js/toggle.js"></script>
+        <script defer src="assets/js/arrow-scroll.js"></script>
+
+        <!-- FONT -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header class="hidden_header">
+            <nav class="navigation" aria-label="Aiuti alla navigazione">
+                <ul>
+                    <li><a href="#content" class="a_navigation">Vai al contenuto</a></li>
+                    <li><a href="#breadcrumb" class="a_navigation">Dove ti trovi</a></li>
+                    <li><a href="#menu" class="a_navigation">Vai al menu</a></li>
+                    <li><a href="#description" class="a_navigation">Vai alle informazioni sul prodotto</a></li>
+                    <li><a href="#reserve-this-product" class="a_navigation">Vai al <span lang="en">form</span> di prenotazione prodotto</a></li>
+                </ul>
+            </nav>
+
+            <nav id="return" class="navbar_top" aria-label="Menu di navigazione">
+                
+                <h2 class="hidden logo-accessibile">Cuochi per Caso</h2>
+                
+                <button id="menu-button" aria-label="Comprimi o espandi il menu di navigazione" data-hidden="false" aria-expanded="false">
+                    <span class="menu-button-1" aria-hidden="true"></span>
+                    <span class="menu-button-2" aria-hidden="true"></span>
+                    <span class="menu-button-3" aria-hidden="true"></span>
+                </button>
+
+                <ul id="menu">
+                    <li><a href="index.php"><span lang="en">Home</span></a></li>
+                    <li><a href="chisiamo.php">Chi siamo</a></li>
+                    <li><a href="prodotti.php">Prodotti</a></li>
+                    <li><a href="degustazioni.php">Degustazioni</a></li>
+                    <li>[to-profile]</li>
+                </ul>
+            </nav>
+
+            <nav id="breadcrumb" aria-label="Breadcrumb">
+                <p>Ti trovi in: <a href="prodotti.php">Prodotti</a> &gt; [Nome Prodotto]</p>
+            </nav>
+
+            <h1 class="header_text">Cuochi per Caso</h1>
+            <h2 class="header_text">La tua Gastronomia di fiducia</h2>
+                
+        </header>
+
+        <main class="singleproduct_main" id="content">
+            <article class="singleproduct">
+                <div class="singleproduct-img">
+                    [IMAGE]
+                </div>
+                <div class="singleproduct-descrizione" id="description">
+                    <div class="singleproduct-intestazione">
+                        <h2>[Nome Prodotto]</h2>
+
+                        <form method="post" id="modifica-preferiti">
+                            <input type="hidden" name="id_utente" value="[id_utente]">
+                            <input type="hidden" name="nome_prodotto" value="[nome_prodotto]">
+                            [PREFERITO]
+                        </form>
+
+                    </div>                    
+                    <hr class="section-singleproduct">
+                    <div id="singleproduct-diete">
+                        <img src="assets/img/icone/vegano-verde.svg" alt="icona verde con indicazione prodotto vegano">
+                        <span class="diet-label">Prodotto adatto ai vegani</span>
+                        <img src="assets/img/icone/vegetariano-verde.svg" alt="icona verde con indicazione prodotto vegetariano">
+                        <span class="diet-label">Prodotto adatto ai vegetariani</span>
+                        <img src="assets/img/icone/celiaco-verde.svg" alt="icona verde con indicazione prodotto per persone celiache">
+                        <span class="diet-label">Prodotto adatto ai celiaci</span>
+                    </div>
+
+                    <dl class="singleproduct-dettagli" id="single-product-info">
+                        <div class="row">
+                            <dt id="prodotto-categoria">Categoria</dt>
+                            <dd>[Categoria]</dd>
+                        </div>
+                        <div class="row">
+                            <dt id="prodotto-descrizione">Descrizione</dt>
+                            <dd>[Descrizione]</dd>
+                        </div>
+                        <div class="row">
+                            <dt id="prodotto-ingredienti">Ingredienti</dt>
+                            <dd>
+                                <ul aria-labelledby="prodotto-ingredienti">
+                                    [INGREDIENTI]
+                                </ul>
+                            </dd>
+                        </div>
+                        <div class="row">
+                            <dt id="prodotto-valutazione">Valutazione Media</dt>
+                            <dd id="prodotto-valutazione-testo">[Valutazione] su 5 stelle</dd>
+                        </div>
+                        <div class="row">
+                            <dt id="prodotto-prezzo">Prezzo</dt>
+                            <dd id="prodotto-prezzo-testo">[Prezzo] €<span id="prodotto-prezzo-unita"> a [Unita]</span></dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <hr class="section-divider section-singleproduct">
+
+                <h3 class="no-print left" id="reserve-this-product">Prenota Questo Prodotto</h3>
+
+                <p class="print-avviso-form hidden_testo" aria-hidden="true">Prenotazioni e inserimento commenti sono disponibili nella pagina "Prodotto" previa autenticazione (non visibili in stampa).</p>
+
+                <p id="prodotto-nondisponibile">NON DISPONIBILE</p>
+                    
+                [RESERVATION]
+
+                <hr class="section-divider section-singleproduct">
+
+                <h3 class="no-print left">Inserisci Valutazione e Commento</h3>
+                [COMMENT]
+
+                <h3 class="left" id="valutazione-utenti">Valutazioni e Commenti</h3>
+                [OLD_COMMENT]
+                
+                <div class="recensioni-wrapper">
+                    <div class="recensione-container">
+                        [OTHER COMMENTS]
+                    </div>
+                    [COMMENTS BUTTONS]
+                </div>
+                
+            </article>
+        </main>
+
+        <footer>
+            <p class="torna-su"><a href="#return">Torna su</a></p>
+
+            <p>
+                <a href="https://validator.w3.org/check?uri=referer">
+                    <img src="assets/img/loghi/html5.png" alt="HTML5 Valido!">
+                </a>
+            </p>
+            
+            <p>&copy; 2025 Gastronomia Cuochi per Caso - Tutti i diritti sono riservati</p>
+
+            <p>
+                <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                    <img src="assets/img/loghi/css.png" alt="CSS Valido!">
+                </a>
+            </p>
+
+            <p class="new-line">Le immagini presenti su questo sito sono state generate con l'aiuto di intelligenza artificiale.</p>
+        </footer>
+    </body>
+</html>

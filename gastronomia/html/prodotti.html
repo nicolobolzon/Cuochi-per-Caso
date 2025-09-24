@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <title>Prodotti | Gastronomia Cuochi per caso</title>
+        <link rel="icon" href="assets/img/icone/favicon.svg" type="image/svg+xml">
+        <link rel="preload" fetchpriority="high" as="image" href="assets/img/header.webp">
+
+        <meta name="description" content="Gusta i prodotti di Cuochi per Caso: dolci, salati, vegetariani, vegani e per celiaci. Sapori irresistibili ti aspettano!">
+        <meta name="keywords" content="Cuochi per Caso, gastronomia, prodotti, primi, secondi, contorni, antipasti, dolci, vegetariano, vegano, celiaco, valutazioni, prezzo">
+        <meta name="author" content="Cuochi per Caso, Nicolò Bolzon, Gabriele Isacco Magnelli">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="assets/css/print.css" media="print">
+        <link rel="stylesheet" href="assets/css/desktop.css" media="screen ">
+        <link rel="stylesheet" href="assets/css/mobile.css" media="screen and (max-width: 767px)">
+
+        <!--JS-->
+        <script async src="assets/js/prodotti.js"></script>
+        <script src="assets/js/toggle.js"></script>
+
+        <!-- FONT -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header>
+            <nav class="navigation" aria-label="Aiuti alla navigazione">
+                <ul>
+                    <li><a href="#content" class="a_navigation">Vai al contenuto</a></li>
+                    <li><a href="#breadcrumb" class="a_navigation">Dove ti trovi</a></li>
+                    <li><a href="#menu" class="a_navigation">Vai al menu</a></li>
+                    <li><a href="#prodotti" class="a_navigation">Vai all'elenco prodotti</a></li>
+                    <li><a href="#filter" class="a_navigation">Vai alla sezione filtri prodotti</a></li>
+                    <li><a href="#search" class="a_navigation">Vai alla barra di ricerca prodotti</a></li>
+                    <li><a href="#other-filters" class="a_navigation">Vai al filtro di ordinamento prodotti</a></li>
+                </ul>
+            </nav>
+
+            <nav id="return" class="navbar_top" aria-label="Menu di navigazione">
+                
+                <h2 class="hidden logo-accessibile">Cuochi per Caso</h2>
+                
+                <button id="menu-button" aria-label="Comprimi o espandi il menu di navigazione" data-hidden="false" aria-expanded="false">
+                    <span class="menu-button-1" aria-hidden="true"></span>
+                    <span class="menu-button-2" aria-hidden="true"></span>
+                    <span class="menu-button-3" aria-hidden="true"></span>
+                </button>
+
+                <ul id="menu">
+                    <li><a href="index.php"><span lang="en">Home</span></a></li>
+                    <li><a href="chisiamo.php">Chi siamo</a></li>
+                    <li id="here">Prodotti</li>
+                    <li><a href="degustazioni.php">Degustazioni</a></li>
+                    <li>[to-profile]</li>
+                </ul>
+            </nav>
+
+            <nav id="breadcrumb" aria-label="Breadcrumb">
+                <p>Ti trovi in: Prodotti</p>
+            </nav>
+
+            <h1 class="header_text">Cuochi per Caso</h1>
+            <h2 class="header_text">La tua Gastronomia di fiducia</h2>
+                
+        </header>
+
+        <main id="content">
+            <div id="list-content">
+                <aside id="filter">
+                    <h3 class="section-title">Filtri</h3>
+                    <details id="filter-toggle" open>
+                        <summary id="toggle-summary" aria-expanded="false" aria-controls="filter-content"><span id="summary-text"></span></summary>
+                        <form id="filter-content" class="form-bianco" method="get">
+                            <fieldset>
+                                <legend>Filtra i prodotti</legend>
+                                <hr>
+                                <h4> Tipo di Cucina</h4>
+                                <div id="first" class="filters">
+                                    <div class="inline">
+                                        <input type="checkbox" id="isVegetarian" name="Vegetariano" value="Vegetariano">
+                                        <label for="isVegetarian">Vegetariano</label>
+                                    </div>
+                                    <div class="inline">
+                                        <input type="checkbox" id="isVegan" name="Vegano" value="Vegano">
+                                        <label for="isVegan">Vegano</label>
+                                    </div>
+                                    <div class="inline">
+                                        <input type="checkbox" id="isCeliac" name="Celiaco" value="Celiaco">
+                                        <label for="isCeliac">Celiaco</label>
+                                    </div>
+                                </div>
+
+                                <hr>
+
+                                <h4>Categoria</h4>
+                                <div id="second" class="filters">
+                                    <div class="inline">
+                                        <input type="checkbox" id="Antipasto" name="Antipasto" value="Antipasto">
+                                        <label for="Antipasto">Antipasto</label>
+                                    </div>
+                                    <div class="inline">
+                                        <input type="checkbox" id="Primo" name="Primo" value="Primo">
+                                        <label for="Primo">Primo</label>
+                                    </div>
+                                    <div class="inline">
+                                        <input type="checkbox" id="Secondo" name="Secondo" value="Secondo">
+                                        <label for="Secondo">Secondo</label>
+                                    </div>
+                                    <div class="inline">
+                                        <input type="checkbox" id="Contorno" name="Contorno" value="Contorno">
+                                        <label for="Contorno">Contorno</label>
+                                    </div>
+                                    <div class="inline">
+                                        <input type="checkbox" id="Dolce" name="Dolce" value="Dolce">
+                                        <label for="Dolce">Dolce</label>
+                                    </div>
+                                </div>
+
+                                <hr>
+
+                                <h4>Valutazione</h4>
+                                <small class="descrizione-quantita">Filtra per valutazioni superiori a...</small>
+                                <fieldset>
+                                    <legend class="hidden_testo">Valutazione da 1 a 5 stelle</legend>
+                                    <div class="rating">
+                                        <input type="radio" name="rating" id="star5" value="5">
+                                        <label for="star5" title="5 stelle">&#9733;<span class="hidden_testo">5 stelle</span></label>
+
+                                        <input type="radio" name="rating" id="star4" value="4">
+                                        <label for="star4" title="4 stelle">&#9733;<span class="hidden_testo">4 stelle</span></label>
+
+                                        <input type="radio" name="rating" id="star3" value="3">
+                                        <label for="star3" title="3 stelle">&#9733;<span class="hidden_testo">3 stelle</span></label>
+
+                                        <input type="radio" name="rating" id="star2" value="2">
+                                        <label for="star2" title="2 stelle">&#9733;<span class="hidden_testo">2 stelle</span></label>
+
+                                        <input type="radio" name="rating" id="star1" value="1">
+                                        <label for="star1" title="1 stelle">&#9733;<span class="hidden_testo">1 stella</span></label>
+                                    </div>
+                                </fieldset>                                
+                                <hr>
+
+                                <h4>Prezzo</h4>
+                                <div class="filters">
+                                    <label for="price">Prezzo massimo</label>
+                                    <input type="range" id="price" name="price" min="1" max="100">
+                                    <p aria-hidden="true" id="text-price">100 &euro;</p>
+                                </div>
+                            </fieldset>
+                            <div class="button-container" id="vertical">
+                                <button type="button" class="bottoni-neri" id="reset-filters" name="reset">Annulla</button>
+                                <button type="submit" class="bottoni-rossi" id="submit-filters">Conferma</button>
+                            </div>
+
+                        </form>
+                    </details>
+                </aside>
+                <section id="show-products">
+                    <h2 class="section-title">Ricerca e Risultati</h2>
+
+                    <form id="search">
+                        <label for="searching-bar" class="hidden_testo">Barra di ricerca</label>
+                        <input type="search" id="searching-bar" name="nome" placeholder="Cerca un prodotto">
+                        <button type="submit" id="search-submit" aria-label="Cerca"></button>
+                    </form>
+                    <form id="other-filters">
+                        <label for="select-for">Filtra per: </label>
+                        <select id="select-for" name="ordina">
+                            <option value="voto_alto">Dal voto più alto</option>
+                            <option value="voto_basso">Dal voto più basso</option>
+                            <option value="prezzo_alto">Dal prezzo più alto</option>
+                            <option value="prezzo_basso">Dal prezzo più basso</option>
+                        </select>
+                    </form>
+            
+                    <ul class="list" id="prodotti" aria-label="Lista dei prodotti filtrati">
+                        [PRODUCTS]
+                    </ul>
+                    <form id="product-pages">
+                        [BUTTONS]
+                    </form>
+
+                </section>
+            </div>
+        </main>
+        <footer>
+            <p class="torna-su"><a href="#return">Torna su</a></p>
+
+            <p>
+                <a href="https://validator.w3.org/check?uri=referer">
+                    <img src="assets/img/loghi/html5.png" alt="HTML5 Valido!">
+                </a>
+            </p>
+            
+            <p>&copy; 2025 Gastronomia Cuochi per Caso - Tutti i diritti sono riservati</p>
+
+            <p>
+                <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                    <img src="assets/img/loghi/css.png" alt="CSS Valido!">
+                </a>
+            </p>
+
+            <p class="new-line">Le immagini presenti su questo sito sono state generate con l'aiuto di intelligenza artificiale.</p>
+        </footer>
+    </body>
+</html>

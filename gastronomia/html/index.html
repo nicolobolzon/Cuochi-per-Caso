@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <title>Home | Gastronomia Cuochi per caso</title>
+        <link rel="icon" href="assets/img/icone/favicon.svg" type="image/svg+xml">
+        <link rel="preload" fetchpriority="high" as="image" href="assets/img/header.webp">
+
+        <meta name="description" content="Cuochi per Caso: novità da gustare, prodotti deliziosi e i commenti più saporiti dei nostri clienti!">
+        <meta name="keywords" content="Cuochi per Caso, gastronomia, primi, secondi, contorni, antipasti, dolci, recensioni, prodotti">
+        <meta name="author" content="Cuochi per Caso, Nicolò Bolzon, Gabriele Isacco Magnelli">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="assets/css/print.css" media="print">
+        <link rel="stylesheet" href="assets/css/desktop.css" media="screen">
+        <link rel="stylesheet" href="assets/css/mobile.css" media="screen and (max-width: 767px)">
+
+        <!--JS-->
+        <script src="assets/js/toggle.js"></script>
+        <!--<script async src="assets/js/color.js"></script>-->
+
+        <!-- FONT -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    </head>
+    
+    <body>
+        <header>
+            <nav class="navigation" aria-label="Aiuti alla navigazione">
+                <ul>
+                    <li><a href="#home_main" class="a_navigation">Vai al contenuto</a></li>
+                    <li><a href="#breadcrumb" class="a_navigation">Dove ti trovi</a></li>
+                    <li><a href="#menu" class="a_navigation">Vai al menu</a></li>
+                </ul>
+            </nav>
+
+            <nav id="return" class="navbar_top" aria-label="Menu di navigazione">
+                
+                <h2 class="hidden logo-accessibile">Cuochi per Caso</h2>
+                
+                <button id="menu-button" aria-label="Comprimi o espandi il menu di navigazione" data-hidden="false" aria-expanded="false">
+                    <span class="menu-button-1" aria-hidden="true"></span>
+                    <span class="menu-button-2" aria-hidden="true"></span>
+                    <span class="menu-button-3" aria-hidden="true"></span>
+                </button>
+
+                <ul id="menu">
+                    <li id="here"><span lang="en">Home</span></li>
+                    <li><a href="chisiamo.php">Chi siamo</a></li>
+                    <li><a href="prodotti.php">Prodotti</a></li>
+                    <li><a href="degustazioni.php">Degustazioni</a></li>
+                    <li>[to-profile]</li>
+                </ul>
+            </nav>
+
+            <nav id="breadcrumb" aria-label="Breadcrumb">
+                <p>Ti trovi in: <span lang="en" id="current-path">Home</span></p>
+            </nav>
+
+            <h1 class="header_text">Cuochi per Caso</h1>
+            <h2 class="header_text">La tua Gastronomia di fiducia</h2>
+                
+        </header>
+
+        <main id="home_main">
+            <section>
+                <h2 class="section-title" id="best">Prodotti Consigliati</h2>
+                <p class="section-descrizione">Lasciati tentare dalle nostre specialità gastronomiche: una selezione irresistibile di <strong>prodotti</strong> scelti per rendere unico il tuo pranzo o la tua cena di oggi!</p>
+                <ul id="best-products" aria-labelledby="best">
+
+                    [BEST PRODUCTS]
+                     
+                </ul>
+            </section>
+            <section>
+                <div class="promo-box">
+                    <div class="promo-text">
+                        <h3 class="promo-domanda">Ti abbiamo fatto venire fame?</h3>
+                        <p>Scopri tutti i nostri <strong>prodotti</strong> gastronomici: eccellenze da gustare, perché il sapore parla da s&eacute;. Provali e lasciati conquistare!</p>
+                    </div>
+                    <div>
+                        <a href="prodotti.php" class="bottoni-link promo-button">Esplora le ricette</a>
+                    </div>
+                </div>
+            </section>
+
+            <hr class="section-divider">
+
+            <section id="categorie">
+                <h2 class="section-title">I nostri prodotti</h2>
+                <p class="section-descrizione">Dalla pasta fatta a mano ai <strong>secondi</strong> ricchi di sapore, dai <strong>contorni</strong> sfiziosi ai <strong>dolci</strong> che conquistano al primo assaggio: nella nostra <strong>gastronomia</strong> trovi tutto ciò che serve per un pranzo o una cena indimenticabili!</p>
+            
+                <div class="categoria-grid">
+                    <a href="prodotti.php?Antipasto=Antipasto" class="categoria-box">
+                        <img src="assets/img/categoria-antipasti.webp" alt="Visualizza tutti gli Antipasti" aria-hidden="true">
+                        <span>Antipasti</span>
+                    </a>
+                    
+                    <a href="prodotti.php?Primo=Primo" class="categoria-box">
+                        <img src="assets/img/categoria-primi.webp" alt="Visualizza tutti i Primi Piatti" aria-hidden="true">
+                        <span>Primi</span>
+                    </a>
+
+                    <a href="prodotti.php?Secondo=Secondo" class="categoria-box">
+                        <img src="assets/img/categoria-secondi.webp" alt="Visualizza tutti i Secondi Piatti" aria-hidden="true">
+                        <span>Secondi</span>
+                    </a>
+
+                    <a href="prodotti.php?Contorno=Contorno" class="categoria-box">
+                        <img src="assets/img/categoria-contorni.webp" alt="Visualizza tutti i Contorni" aria-hidden="true">
+                        <span>Contorni</span>
+                    </a>
+
+                    <a href="prodotti.php?Dolce=Dolce" class="categoria-box">
+                        <img src="assets/img/categoria-dolci.webp" alt="Visualizza tutti i Dolci" aria-hidden="true">
+                        <span>Dolci</span>
+                    </a>
+                </div>
+            </section>
+
+            <hr class="section-divider">
+
+            <section id="degustazioni-home">
+                <h2 class="section-title" id="news">Novit&agrave; imperdibile!</h2>
+                <p class="section-descrizione">Vivi un'esperienza unica: vieni a degustare i nostri <strong>prodotti</strong> direttamente in negozio.</p>
+
+                <div class="promo-box">
+                    <ul aria-labelledby="news">
+                        <li>Assaggia i <strong>prodotti</strong> più amati dai nostri clienti</li>
+                        <li>Scopri nuovi sapori e abbinamenti</li>
+                        <li>Consigli personalizzati dal nostro staff</li>
+                    </ul>
+
+                    <div>
+                        <a href="degustazioni.php" class="bottoni-link promo-button" id="link-degustazione">Prenota ora!</a>
+                    </div>
+                </div>
+
+            </section>
+
+            <hr class="section-divider">
+            <section class="recensioni">
+                <h2 class="section-title">Recensioni</h2>
+                <p class="section-descrizione">Cosa dicono i nostri clienti? Scopri le <strong>recensioni</strong> sui nostri piatti e lasciati conquistare!</p>
+                    <div class="recensione-container">
+                        [BEST COMMENTS]
+                    </div>
+            </section>
+        </main>
+
+        <footer>
+            <p class="torna-su"><a href="#return">Torna su</a></p>
+
+            <p>
+                <a href="https://validator.w3.org/check?uri=referer">
+                    <img src="assets/img/loghi/html5.png" alt="HTML5 Valido!">
+                </a>
+            </p>
+            
+            <p>&copy; 2025 Gastronomia Cuochi per Caso - Tutti i diritti sono riservati</p>
+
+            <p>
+                <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                    <img src="assets/img/loghi/css.png" alt="CSS Valido!">
+                </a>
+            </p>
+
+            <p class="new-line">Le immagini presenti su questo sito sono state generate con l'aiuto di intelligenza artificiale.</p>
+        </footer>
+    </body>
+</html>

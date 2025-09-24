@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <title>Area Riservata | Gastronomia Cuochi per caso</title>
+        <link rel="icon" href="assets/img/icone/favicon.svg" type="image/svg+xml">
+        <link rel="preload" fetchpriority="high" as="image" href="assets/img/header.webp">
+
+        <meta name="description" content="Bentornato in Cuochi per Caso! Accedi e continua il tuo viaggio tra sapori, degustazioni e i nostri prodotti più golosi.">
+        <meta name="keywords" content="Cuochi per Caso, gastronomia, autenticazione, registrazione, accesso">
+        <meta name="author" content="Cuochi per Caso, Nicolò Bolzon, Gabriele Isacco Magnelli">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="assets/css/print.css" media="print">
+        <link rel="stylesheet" href="assets/css/desktop.css" media="screen ">
+        <link rel="stylesheet" href="assets/css/mobile.css" media="screen and (max-width: 767px)">
+
+        <!--JS-->
+        <script async src="assets/js/areariservata.js"></script>
+        <script src="assets/js/toggle.js"></script>
+
+        <!-- FONT -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    </head>
+    <body class="no-print-content">
+        <header>
+            <nav class="navigation" aria-label="Aiuti alla navigazione">
+                <ul>
+                    <li><a href="#content" class="a_navigation">Vai al <span lang="en">form</span> di accesso</a></li>
+                    <li><a href="#breadcrumb" class="a_navigation">Dove ti trovi</a></li>
+                    <li><a href="#menu" class="a_navigation">Vai al menu</a></li>
+                    <li><a href="#register" class="a_navigation">Vai al <span lang="en">link</span> per registrarti</a></li>
+                </ul>
+            </nav>
+
+            <nav id="return" class="navbar_top" aria-label="Menu di navigazione">
+                
+                <h2 class="hidden logo-accessibile">Cuochi per Caso</h2>
+                
+                <button id="menu-button" aria-label="Comprimi o espandi il menu di navigazione" data-hidden="false" aria-expanded="false">
+                    <span class="menu-button-1" aria-hidden="true"></span>
+                    <span class="menu-button-2" aria-hidden="true"></span>
+                    <span class="menu-button-3" aria-hidden="true"></span>
+                </button>
+
+                <ul id="menu">
+                    <li><a href="index.php"><span lang="en">Home</span></a></li>
+                    <li><a href="chisiamo.php">Chi siamo</a></li>
+                    <li><a href="prodotti.php">Prodotti</a></li>
+                    <li><a href="degustazioni.php">Degustazioni</a></li>
+                    <li id="here"><span lang="en">Login</span></li>
+                </ul>
+            </nav>
+
+            <nav id="breadcrumb" aria-label="Breadcrumb">
+                <p>Ti trovi in: <span lang="en" id="current-path">Login</span></p>
+            </nav>
+
+            <h1 class="header_text">Cuochi per Caso</h1>
+            <h2 class="header_text">La tua Gastronomia di fiducia</h2>
+                
+        </header>
+        <main id="content">
+            <h2 class="section-title">Accedi</h2>
+            <p class="section-descrizione">Riprendi il tuo viaggio gastronomico con noi!</p>
+                <form method="post" action="login.php[reference-product][reference-tasting]" class="form-bianco" id="login-user">
+                    <fieldset>
+                        <legend class="hidden" id="legend-login-info">Credenziali utente per il login</legend>
+                        <div>
+                            <label id="lbl_login_name" for="login_username" class="block"><span lang="en">Username</span></label>
+                            <input type="text" name="username" id="login_username" required data-msg-required="Inserisci il tuo username" autocomplete="username" data-msg-invalid="Username inserito non valido" placeholder="Username" class="width"> 
+                            <details open>
+                                <summary id="hints-username" class="hints" aria-expanded="false" aria-controls="hint-list-username">
+                                    Suggerimenti <span lang="en">username</span>
+                                </summary>
+                                <ul class="suggestions-list" id="hint-list-username" aria-labelledby="hints-username">
+                                    <li id="letter-number-username">Inserire solo lettere o numeri</li>
+                                    <li id="min-char-username">Minimo 4 caratteri</li>
+                                    <li id="max-char-username">Massimo 16 caratteri</li>
+                                    <li id="space-username">Nessuno spazio consentito</li>
+                                </ul>
+                            </details>
+                            [username-error]
+                        </div>
+                        <div>
+                            <label id="lbl_login_password" for="login_password" class="block">Password</label>
+                            <input type="password" name="password" id="login_password" required data-msg-required="Inserisci la tua password" placeholder="Password" class="width" autocomplete="current-password">
+                            <details open>
+                                <summary id="hints-password" class="hints" aria-expanded="false" aria-controls="hint-list-password">
+                                    Suggerimenti <span lang="en">Password</span>
+                                </summary>
+                                <ul class="suggestions-list" id="hint-list-password" aria-labelledby="hints-password">
+                                    <li id="lowercase-letter-password">Almeno una lettera minuscola</li>
+                                    <li id="uppercase-letter-password">Almeno una lettera maiuscola</li>
+                                    <li id="number-password">Almeno un numero</li>
+                                    <li id="special-char-password">Almeno un carattere speciale ( &#46; &#44; &#33; &#63; &#64; &#43; &#92; &#45; &#95; &euro; &#36; &#37; &amp; &#94; &#42; &lt; &gt; &#35; &#61; )</li>
+                                    <li id="min-letter-password">Almeno 8 caratteri</li>
+                                    <li id="valid-password">Formato valido</li>
+                                </ul>
+                            </details>
+                            [password-error]
+                        </div>
+
+                        [error]
+
+                        <div class="button-container">
+                            <button type="submit" name="submit-login" id="submit-login" class="bottoni-rossi">Accedi</button>
+                        </div>
+
+                    </fieldset>
+                    <div id="to-register">
+                        <h4>Sei nuovo qui?</h4>
+                        <p class="privacy-area">Se non hai ancora assaporato qualcosa di eccezionale della nostra gastronomia e desideri provare qualcosa di nuovo:</p> 
+                        <p id="register"><a href="register.php[reference-product][reference-tasting]">CREA UN NUOVO <span lang="en">ACCOUNT</span></a></p>
+                    </div>
+                </form>
+        </main>
+        <footer>
+            <p class="torna-su"><a href="#return">Torna su</a></p>
+
+            <p>
+                <a href="https://validator.w3.org/check?uri=referer">
+                    <img src="assets/img/loghi/html5.png" alt="HTML5 Valido!">
+                </a>
+            </p>
+            
+            <p>&copy; 2025 Gastronomia Cuochi per Caso - Tutti i diritti sono riservati</p>
+
+            <p>
+                <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                    <img src="assets/img/loghi/css.png" alt="CSS Valido!">
+                </a>
+            </p>
+
+            <p class="new-line">Le immagini presenti su questo sito sono state generate con l'aiuto di intelligenza artificiale.</p>
+        </footer>
+    </body>
+</html>

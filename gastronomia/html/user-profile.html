@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <title>Profilo | Gastronomia Cuochi per caso</title>
+        <link rel="icon" href="assets/img/icone/favicon.svg" type="image/svg+xml">
+        <link rel="preload" fetchpriority="high" as="image" href="assets/img/header.webp">
+
+        <meta name="description" content="Il tuo profilo Cuochi per Caso: preferiti, prenotazioni e recensioni sfiziose in un click!">
+        <meta name="keywords" content="Cuochi per Caso, gastronomia, profilo utente, area riservata, preferiti, prenotazioni, recensioni, degustazioni, prodotti, logout">
+        <meta name="author" content="Cuochi per Caso, Nicolò Bolzon, Gabriele Isacco Magnelli">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="assets/css/print.css" media="print">
+        <link rel="stylesheet" href="assets/css/desktop.css" media="screen ">
+        <link rel="stylesheet" href="assets/css/mobile.css" media="screen and (max-width: 767px)">
+
+        <!--JS-->
+        <script src="assets/js/toggle.js"></script>
+
+        <!-- FONT -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header>
+            <nav class="navigation" aria-label="Aiuti alla navigazione">
+                <ul>
+                    <li><a href="#user-profile-main" class="a_navigation">Vai al contenuto</a></li>
+                    <li><a href="#breadcrumb" class="a_navigation">Dove ti trovi</a></li>
+                    <li><a href="#menu" class="a_navigation">Vai al menu</a></li>
+                    <li><a href="#user-info" class="a_navigation">Vai alle informazioni utente</a></li>
+                    <li><a href="#user-settings" class="a_navigation">Vai al <span lang="en">link</span> per modificare le informazioni utente</a></li>
+                    <li><a href="#user-profile-sezionipagina" class="a_navigation">Vai alla selezione sezioni pagina</a></li>
+                    <li><a href="#logout-form" class="a_navigation">Vai al bottone di <span lang="en">logout</span></a></li>
+                </ul>
+            </nav>
+
+            <nav id="return" class="navbar_top" aria-label="Menu di navigazione">
+                
+                <h2 class="hidden logo-accessibile">Cuochi per Caso</h2>
+                
+                <button id="menu-button" aria-label="Comprimi o espandi il menu di navigazione" data-hidden="false" aria-expanded="false">
+                    <span class="menu-button-1" aria-hidden="true"></span>
+                    <span class="menu-button-2" aria-hidden="true"></span>
+                    <span class="menu-button-3" aria-hidden="true"></span>
+                </button>
+
+                <ul id="menu">
+                    <li><a href="index.php"><span lang="en">Home</span></a></li>
+                    <li><a href="chisiamo.php">Chi siamo</a></li>
+                    <li><a href="prodotti.php">Prodotti</a></li>
+                    <li><a href="degustazioni.php">Degustazioni</a></li>
+                    <li id="here">Profilo</li>
+                </ul>
+            </nav>
+
+            <nav id="breadcrumb" aria-label="Breadcrumb">
+                <p>Ti trovi in: Profilo</p>
+            </nav>
+            
+            <h1 class="header_text">Cuochi per Caso</h1>
+            <h2 class="header_text">La tua Gastronomia di fiducia</h2>
+                
+        </header>
+
+        <main id="user-profile-main">
+            <section>
+                <h2 class="section-title">Profilo Utente di [USERNAME]</h2>
+                <div id="user-profile-1">
+                    <p class="section-descrizione" id="user-profile-saluto">Ciao, <span>[Nome]</span></p>
+                    <p class="section-descrizione" id="user-profile-description">In questa pagina personale puoi consultare il riepilogo dei tuoi dati, i <strong>prodotti</strong> <strong>preferiti</strong>, le <strong>prenotazioni</strong> di <strong>prodotti</strong> e <strong>degustazioni</strong>, e le <strong>recensioni</strong> che hai inserito.</p>
+                </div>
+            </section>
+
+            <div id="user-info">
+                [ImmagineProfilo]
+                <div id="general-info">
+                    <dl>
+                        <dt>Nome e Cognome</dt>
+                        <dd id="user-name">[Nome Cognome]</dd>
+                        <dt>Et&agrave;</dt>
+                        <dd>[Eta]</dd>
+                        <dt>Iscritto dal</dt>
+                        <dd>[Data Iscrizione]</dd>
+                    </dl>
+                </div>
+            </div>
+
+            <div id="user-settings">
+                <a href="user-settings.php" class="bottoni-link">Modifica Dati Profilo</a>
+            </div>
+
+            <nav aria-label="Sommario per accesso veloce alle sezioni della pagina" id="user-profile-summary">
+                
+                <div class="info-sezione">
+                    <h3 id="user-profile-sezionipagina">Sezioni Pagina</h3>
+                </div>
+
+                <ul class="button-container">
+                    <li class="bottoni-link"><a href="#prodotti-preferiti">Prodotti Preferiti</a></li>
+                    <li class="bottoni-link"><a href="#prodotti-prenotati">Prodotti Prenotati</a></li>
+                    <li class="bottoni-link"><a href="#degustazioni-prenotate">Degustazioni Prenotate</a></li>
+                    <li class="bottoni-link"><a href="#recensioni-prodotti">Recensioni Prodotti</a></li>
+                </ul>
+            </nav>
+
+            <hr class="section-divider">
+
+            <section>
+
+                <!-- PRODOTTI PREFERITI -->
+
+                <h3 class="section-title" id="prodotti-preferiti">I tuoi prodotti preferiti</h3>
+                <p class="section-descrizione">In questa sezione della pagina puoi vedere i <strong>prodotti</strong> che hai contrassegnato come <strong>preferiti</strong>.</p>
+                
+                [Prodotti Preferiti]
+                
+            </section>
+
+            <!-- PRODOTTI PRENOTATI -->
+
+            <hr class="section-divider">
+
+            <section>
+                <h3 class="section-title" id="prodotti-prenotati">Le tue prenotazioni</h3>
+                <p class="section-descrizione">In questa sezione della pagina puoi visualizzare i <strong>prodotti</strong> che hai prenotato sul nostro sito.</p>
+                
+                [Prodotti Prenotati]
+
+            </section>
+
+            <!-- DEGUSTAZIONI PROSSIME --> 
+
+            <hr class="section-divider">
+
+            <section>
+                <h3 class="section-title" id="degustazioni-prenotate">Le tue degustazioni</h3>
+                <p class="section-descrizione">In questa sezione della pagina puoi vedere le <strong>degustazioni</strong> che hai prenotato.</p>
+
+                [Degustazioni Prossime]
+                
+            </section>
+
+            <hr class="section-divider">
+
+            <section>
+                <h3 class="section-title" id="recensioni-prodotti">Le tue recensioni</h3>
+                <p class="section-descrizione">In questa sezione della pagina puoi visualizzare le <strong>recensioni</strong> che hai scritto per i <strong>prodotti</strong> sul nostro sito.</p>
+                
+                [Recensioni Prodotti]
+
+            </section>
+
+            <form id="logout-form" method="get" action="conferma-scelta.php">
+                <input type="hidden" name="delete" value="logout-button">
+                <div class="button-container">
+                    <button type="submit" id="logout-button" class="bottoni-rossi">
+                        <span lang="en">Logout</span>
+                    </button>
+                </div>
+            </form>
+
+        </main>
+        <footer>
+            <p class="torna-su"><a href="#return">Torna su</a></p>
+
+            <p>
+                <a href="https://validator.w3.org/check?uri=referer">
+                    <img src="assets/img/loghi/html5.png" alt="HTML5 Valido!">
+                </a>
+            </p>
+            
+            <p>&copy; 2025 Gastronomia Cuochi per Caso - Tutti i diritti sono riservati</p>
+
+            <p>
+                <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                    <img src="assets/img/loghi/css.png" alt="CSS Valido!">
+                </a>
+            </p>
+
+            <p class="new-line">Le immagini presenti su questo sito sono state generate con l'aiuto di intelligenza artificiale.</p>
+        </footer>
+    </body>
+</html>

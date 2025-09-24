@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <title>Chi Siamo | Gastronomia Cuochi per caso</title>
+        <link rel="icon" href="assets/img/icone/favicon.svg" type="image/svg+xml">
+        <link rel="preload" fetchpriority="high" as="image" href="assets/img/header.webp">
+
+        <meta name="description" content="Chi siamo di Cuochi per Caso: gastronomia a Padova dove passione, creatività e i tuoi suggerimenti incontrano i nostri prodotti.">
+        <meta name="keywords" content="Cuochi per Caso, gastronomia, Padova, storia, chef, cucina casalinga, orari, suggerimento">
+        <meta name="author" content="Cuochi per Caso, Nicol&ograve; Bolzon, Gabriele Isacco Magnelli">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="assets/css/print.css" media="print">
+        <link rel="stylesheet" href="assets/css/desktop.css" media="screen ">
+        <link rel="stylesheet" href="assets/css/mobile.css" media="screen and (max-width: 767px)">
+
+        <!--JS-->
+        <script async src="assets/js/chi-siamo.js"></script>
+        <script src="assets/js/toggle.js"></script>
+
+        <!-- FONT -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    </head>
+    
+    <body>
+        <header>
+            <nav class="navigation" aria-label="Aiuti alla navigazione">
+                <ul>
+                    <li><a href="#content" class="a_navigation">Vai al contenuto</a></li>
+                    <li><a href="#breadcrumb" class="a_navigation">Dove ti trovi</a></li>
+                    <li><a href="#menu" class="a_navigation">Vai al menu</a></li>
+                    <li><a href="#advice" class="a_navigation">Vai a inserisci suggerimento</a></li>
+                </ul>
+            </nav>
+
+            <nav id="return" class="navbar_top" aria-label="Menu di navigazione">
+                
+                <h2 class="hidden logo-accessibile">Cuochi per Caso</h2>
+                
+                <button id="menu-button" aria-label="Comprimi o espandi il menu di navigazione" data-hidden="false" aria-expanded="false">
+                    <span class="menu-button-1" aria-hidden="true"></span>
+                    <span class="menu-button-2" aria-hidden="true"></span>
+                    <span class="menu-button-3" aria-hidden="true"></span>
+                </button>
+
+                <ul id="menu">
+                    <li><a href="index.php"><span lang="en">Home</span></a></li>
+                    <li id="here">Chi siamo</li>
+                    <li><a href="prodotti.php">Prodotti</a></li>
+                    <li><a href="degustazioni.php">Degustazioni</a></li>
+                    <li>[to-profile]</li>
+                </ul>
+            </nav>
+
+            <nav id="breadcrumb" aria-label="Breadcrumb">
+                <p>Ti trovi in: Chi Siamo</p>
+            </nav>
+
+            <h1 class="header_text">Cuochi per Caso</h1>
+            <h2 class="header_text">La tua Gastronomia di fiducia</h2>
+        </header>
+
+        <main id="content">
+            <section id="storia">
+                <h2 class="section-title">La nostra storia</h2>
+                <p class="section-descrizione" id="descrizione-storia-iniziale">
+                    <strong>"Cuochi per Caso"</strong> &egrave; una gastronomia con una lunga <strong>storia</strong>. Oggi la gestiamo noi, due studenti di Informatica dell’Universit&agrave; di <strong>Padova</strong>.
+                    Il nome non è solo un gioco di parole: dovevamo creare il sito web, ma tra una riga di codice e una lasagna, ci siamo messi a cucinare! Ora uniamo passione, innovazione e sapori autentici… per caso, ma con tanto cuore.
+                </p>
+
+                <hr class="section-divider">
+
+                <article id="storia-old">
+                    <img src="assets/img/old-esterno-gastronomia.webp" alt="Facciata del primo e antico edificio della gastronomia Cuochi per Caso">
+                    <div class="testo">
+                        <h3>La nostra vecchia storia</h3>
+                        <p>
+                            Tanto tempo fa, le ricette si tramandavano a voce. Il profumo del rag&ugrave; riempiva le strade. Nasceva <strong>Cuochi per Caso</strong>. Era un piccolo regno di sapori fatti in casa, fatto con amore.
+                            Le nonne cucinavano a occhi chiusi. I clienti entravano per una cosa veloce e uscivano con tre vassoi e un sorriso.
+                        </p>
+                    </div>
+                </article>
+
+                <hr class="section-divider">
+
+                <article id="storia-oggi">
+                    <img src="assets/img/esterno-gastronomia.webp" alt="Facciata dell'attuale e nuovo edificio della gastronomia Cuochi per Caso">
+                    <div class="testo">
+                        <h3>La nostra nuova storia</h3>
+                        <p>
+                            Poi siamo arrivati noi. Volevamo solo sistemare il sito web. Il piano era semplice: aggiungere qualche pagina e mostrare i piatti del giorno.
+                            Ma un giorno manca il cuoco, il giorno dopo pure. Così ci siamo ritrovati con il mestolo in mano e il grembiule addosso. Ora cuciniamo davvero, e siamo felici. Siamo diventati <strong>cuochi per caso</strong>.
+                        </p>
+                    </div>
+                </article>
+            </section>
+
+            <hr class="section-divider">
+
+            <section id="chisiamo-chef">
+                <h2 class="section-title" id="chef-section-title">I nostri Chef</h2> 
+                <div id="chef-container">
+                    <article>
+                        <div class="chef-content">
+                            <img src="assets/img/chef-gabriele.webp" alt="Foto in cucina e versione robotica dello chef Gabriele Magnelli">
+                            <div class="chef-content-descrizione">
+                                <h3>Gabriele Magnelli</h3>
+                                <p><strong>Gabriele</strong> &egrave; uno studente di Informatica all’Universit&agrave; di <strong>Padova</strong>, &egrave; lo <span lang="fr"><strong>chef</strong></span> del codice dinamico: appassionato di <span lang="en">JavaScript</span>, d&agrave; vita a pagine interattive e saporite, mescolando logica e creativit&agrave; come in una ricetta bilanciata.</p>
+                                <a class="chef-email" href="mailto:gabrieleisacco.magnelli@studenti.unipd.it">gabriele.magnelli@studenti.unipd.it</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article>
+                        <div class="chef-content">
+                            <img src="assets/img/chef-nicolo.webp" alt="Foto in cucina dello chef Nicol&ograve; Bolzon">
+                            <div class="chef-content-descrizione">
+                                <h3>Nicol&ograve; Bolzon</h3>
+                                <p><strong>Nicol&ograve;</strong> &egrave; uno studente di Informatica all’Universit&agrave; di <strong>Padova</strong> con la passione per il front-end e per l’impiattamento… di pagine web. Nella gastronomia "Cuochi per Caso", si occupa di servire interfacce appetitose e accessibili.</p>
+                                <a class="chef-email" href="mailto:nicolo.bolzon@studenti.unipd.it">nicolo.bolzon@studenti.unipd.it</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <hr class="section-divider">
+
+            <section id="advice">
+                <h2 class="section-title">Hai un suggerimento?</h2>
+                <p class="section-descrizione">Dicci la tua! Che sia un complimento, un consiglio o un'idea brillante, siamo tutto orecchi. Compila il box qui sotto e aiutaci a rendere la nostra gastronomia ancora pi&ugrave; gustosa!</p>
+
+                <p class="print-avviso-form hidden_testo" aria-hidden="true">I commenti e suggerimenti possono essere inseriti nella pagina "Chi Siamo" (non disponibile in stampa).</p>
+
+                <form method="post" action="chisiamo.php" id="advice-form" class="form-bianco">
+                    <fieldset>
+                        <legend class="hidden">Modulo per inviare suggerimenti alla gastronomia</legend>
+                        <label for="user-advice" class="form-label">Scrivi qua il tuo suggerimento</label>
+                        <details open>
+                            <summary id="hints-advice" class="hints" aria-expanded="false" aria-controls="hint-list-advice">
+                                Requisiti per scrivere un suggerimento
+                            </summary>
+                            <ul class="suggestions-list" id="hint-list-advice" aria-labelledby="hints-advice">
+                                <li id="min-char-advice">Minimo 30 caratteri</li>
+                                <li id="max-char-advice">Massimo 300 caratteri</li>
+                            </ul>
+                        </details>
+                        <textarea name="suggerimento" placeholder="Scrivi un suggerimento" id="user-advice" required minlength="30" maxlength="300"></textarea>
+                        <p>[comment-error]</p>
+                    </fieldset>
+                    <div class="button-container">
+                        <button type="reset" class="bottoni-neri" id="reset-advice">Annulla</button>
+                        <button type="submit" class="bottoni-rossi" id="submit-advice" name="advice">Conferma</button>
+                    </div>
+                </form>
+            </section>
+
+            <hr class="section-divider">
+
+            <section id="chisiamo-info">
+                <h2 class="section-title">Come trovarci</h2>
+                <p>Hai voglia di una pausa gustosa tra un'equazione e una riga di codice? Vieni a trovarci in <span class="chisiamo-bold">Via Trieste 63, 35137 - <strong>Padova</strong></span>! Tra un algoritmo e l’altro, ti aspetta qualche delizia che far&agrave; felice anche il palato pi&ugrave; informatico!</p>
+                <h3>Orari</h3>
+                <p>Siamo aperti dal luned&igrave; al sabato, dalle <time datetime="10:00">10:00</time> alle <time datetime="13:00">13:00</time> e dalle <time datetime="16:00">16:00</time> alle <time datetime="20:00">20:00</time>. La domenica ci trovi solo al mattino!</p>
+                <h3>Informazioni</h3>
+                <p>Hai bisogno di pi&ugrave; informazioni sulla nostra <strong>gastronomia</strong>? Chiamaci o, meglio ancora, vieni a trovarci di persona! Cos&igrave;, tra una chiacchierata e l’altra, potresti anche assaggiare qualche nostra specialit&agrave;… provare per credere!</p>
+            </section>
+
+        </main>
+        <footer>
+            <p class="torna-su"><a href="#return">Torna su</a></p>
+
+            <p>
+                <a href="https://validator.w3.org/check?uri=referer">
+                    <img src="assets/img/loghi/html5.png" alt="HTML5 Valido!">
+                </a>
+            </p>
+            
+            <p>&copy; 2025 Gastronomia Cuochi per Caso - Tutti i diritti sono riservati</p>
+
+            <p>
+                <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                    <img src="assets/img/loghi/css.png" alt="CSS Valido!">
+                </a>
+            </p>
+
+            <p class="new-line">Le immagini presenti su questo sito sono state generate con l'aiuto di intelligenza artificiale.</p>
+        </footer>
+    </body>
+</html>

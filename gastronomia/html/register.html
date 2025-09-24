@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <title>Registrazione | Gastronomia Cuochi per caso</title>
+        <link rel="icon" href="assets/img/icone/favicon.svg" type="image/svg+xml">
+
+        <meta name="description" content="Entra in Cuochi per Caso: registrati e inizia a esplorare le nostre degustazioni e i migliori prodotti locali.">
+        <meta name="keywords" content="Cuochi per Caso, gastronomia, registrazione, crea account utente, crea account, iscrizione clienti">
+        <meta name="author" content="Cuochi per Caso, Nicolò Bolzon, Gabriele Isacco Magnelli">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="assets/css/print.css" media="print">
+        <link rel="stylesheet" href="assets/css/desktop.css" media="screen ">
+        <link rel="stylesheet" href="assets/css/mobile.css" media="screen and (max-width: 767px)">
+
+        <!--JS-->
+        <script async src="assets/js/register.js"></script>
+        <script src="assets/js/toggle.js"></script>
+
+        <!-- FONT -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    </head>
+    <body class="no-print-content">
+        <header>
+            <nav class="navigation" aria-label="Aiuti alla navigazione">
+                <ul>
+                    <li><a href="#register-main" class="a_navigation">Vai al <span lang="en">form</span> di registrazione</a></li>
+                    <li><a href="#breadcrumb" class="a_navigation">Dove ti trovi</a></li>
+                    <li><a href="#menu" class="a_navigation">Vai al menu</a></li>
+                    <li><a href="#register" class="a_navigation">Vai al <span lang="en">link</span> per autenticarti</a></li>
+                </ul>
+            </nav>
+
+            <nav id="return" class="navbar_top" aria-label="Menu di navigazione">
+                
+                <h2 class="hidden logo-accessibile">Cuochi per Caso</h2>
+                
+                <button id="menu-button" aria-label="Comprimi o espandi il menu di navigazione" data-hidden="false" aria-expanded="false">
+                    <span class="menu-button-1" aria-hidden="true"></span>
+                    <span class="menu-button-2" aria-hidden="true"></span>
+                    <span class="menu-button-3" aria-hidden="true"></span>
+                </button>
+
+                <ul id="menu">
+                    <li><a href="index.php"><span lang="en">Home</span></a></li>
+                    <li><a href="chisiamo.php">Chi siamo</a></li>
+                    <li><a href="prodotti.php">Prodotti</a></li>
+                    <li><a href="degustazioni.php">Degustazioni</a></li>
+                    <li>[to-profile]</li>
+                </ul>
+            </nav>
+
+            <nav id="breadcrumb" aria-label="Breadcrumb">
+                <p>Ti trovi in: Registrazione</p>
+            </nav>
+            
+            <h1 class="header_text">Cuochi per Caso</h1>
+            <h2 class="header_text">La tua Gastronomia di fiducia</h2>
+                
+        </header>
+
+        <main id="register-main">
+            <h2 class="section-title">Registrati</h2>
+            <p class="section-descrizione">Comincia il tuo viaggio gastronomico con noi!</p>
+            
+                <form method="post" action="register.php[reference-product][reference-tasting]" class="form-bianco" id="register-form">
+                    <fieldset>
+                        <legend class="hidden" id="legend-personal-info">Informazioni anagrafiche e credenziali utente</legend>
+                        <div>
+                            <label id="lbl_register_username" for="register_username">Username</label>
+                            <input id="register_username" class="register_input" type="text" name="username" required data-msg-required="Inserisci il tuo username" placeholder="Username" autocomplete="username">
+                            <details open>
+                                <summary id="hints-username" class="hints" aria-expanded="false" aria-controls="hint-list-username">
+                                    Suggerimenti Username
+                                </summary>
+                                <ul class="suggestions-list" id="hint-list-username" aria-labelledby="hints-username">
+                                    <li id="letter-number-username">Inserire solo lettere o numeri</li>
+                                    <li id="min-char-username">Minimo 4 caratteri</li>
+                                    <li id="max-char-username">Massimo 16 caratteri</li>
+                                    <li id="space-username">Nessuno spazio consentito</li>
+                                </ul>
+                            </details>
+                            [username-error]
+                        </div>
+                        <div>
+                            <label id="lbl_register_nome" for="register_nome">Nome</label> 
+                            <input id="register_nome" class="register_input" type="text" name="nome"  required data-msg-required="Inserisci il tuo nome" placeholder="Nome" autocomplete="given-name">
+                            <details open>
+                                <summary id="hints-name" class="hints" aria-expanded="false" aria-controls="hint-list-name">
+                                    Suggerimenti Nome
+                                </summary>
+                                <ul class="suggestions-list" id="hint-list-name" aria-labelledby="hints-name">
+                                    <li id="letter-name">Inserire solo lettere</li>
+                                    <li id="min-char-name">Minimo 1 carattere</li>
+                                    <li id="max-char-name">Massimo 15 caratteri</li>
+                                    <li id="space-name">Nessuno spazio consentito</li>
+                                </ul>
+                            </details>
+                            [name-error]
+                        </div>
+                        <div> 
+                            <label id="lbl_register_cognome" for="register_cognome">Cognome</label>
+                            <input id="register_cognome" class="register_input" type="text" name="cognome" required data-msg-required="Inserisci il tuo cognome" placeholder="Cognome" autocomplete="family-name">
+                            <details open>
+                                <summary id="hints-surname" class="hints" aria-expanded="false" aria-controls="hint-list-surname">
+                                    Suggerimenti Cognome
+                                </summary>
+                                <ul class="suggestions-list" id="hint-list-surname" aria-labelledby="hints-surname">
+                                    <li id="letter-surname">Inserire solo lettere</li>
+                                    <li id="min-char-surname">Minimo 1 carattere</li>
+                                    <li id="max-char-surname">Massimo 15 caratteri</li>
+                                    <li id="space-surname">Nessuno spazio consentito</li>
+                                </ul>
+                            </details>
+                            [surname-error]
+                        </div>
+                        <div>    
+                            <label id="lbl_register_datanascita" for="register_datanascita">Data di nascita</label>
+                            <input id="register_datanascita" class="register_input" type="date" name="data" min="1900-01-01" max="[max-date]" required data-msg-required="Inserisci la tua data di nascita" autocomplete="bday">
+                            <details open>
+                                <summary id="hints-date" class="hints" aria-expanded="false" aria-controls="hint-list-date">
+                                    Suggerimenti Data di Nascita
+                                </summary>
+                                <ul class="suggestions-list" id="hint-list-date" aria-labelledby="hints-date">
+                                    <li id="min-date">Devi avere almeno 18 anni</li>
+                                    <li id="max-date">Sono accettate solo le date successive al 1 gennaio 1900</li>
+                                </ul>
+                            </details>
+                            [date-error]
+                        </div>
+                        <div>  
+                            <label id="lbl_register_email" for="register_email"><span lang="en">Email</span></label>
+                            <input type="email" name="email" id="register_email"  data-msg-required="Inserisci la tua email" required data-msg-invalid="L'email inserita non Ã¨ corretta" placeholder="antonella.clerici@email.com" autocomplete="email">
+                            <details open>
+                                <summary id="hints-email" class="hints" aria-expanded="false" aria-controls="hint-list-email">
+                                    Suggerimenti <span lang="en">Email</span>
+                                </summary>
+                                <ul class="suggestions-list" id="hint-list-email" aria-labelledby="hints-email">
+                                    <li id="space-email">Nessuno spazio consentito</li>
+                                    <li id="domain-char">Il dominio deve contenere almeno due caratteri</li>
+                                </ul>
+                            </details>
+                            [email-error]
+                        </div>
+                        <div>   
+                            <label id="lbl_register_password" for="register_password"><span lang="en">Password</span></label>
+                            <input type="password" name="password" id="register_password" required data-msg-required="Inserisci la tua password" placeholder="Password" autocomplete="new-password">
+                            <details open>
+                                <summary id="hints-password" class="hints" aria-expanded="false" aria-controls="hint-list-password">
+                                    Suggerimenti <span lang="en">Password</span>
+                                </summary>
+                                <ul class="suggestions-list" id="hint-list-password" aria-labelledby="hints-password">
+                                    <li id="lowercase-letter-password">Almeno una lettera minuscola</li>
+                                    <li id="uppercase-letter-password">Almeno una lettera maiuscola</li>
+                                    <li id="number-password">Almeno un numero</li>
+                                    <li id="special-char-password">Almeno un carattere speciale ( &#46; &#44; &#33; &#63; &#64; &#43; &#92; &#45; &#95; &euro; &#36; &#37; &amp; &#94; &#42; &lt; &gt; &#35; &#61; )</li>
+                                    <li id="min-letter-password">Almeno 8 caratteri</li>
+                                    <li id="valid-password">Formato valido</li>
+                                </ul>
+                            </details>
+                            [password-error]
+                        </div>
+                        <div>
+                            <label id="lbl_register_password2" for="register_password2">Conferma <span lang="en">password</span></label>
+                            <input type="password" name="repeat-password" id="register_password2" required data-msg-required="Reinserisci la tua password" placeholder="Conferma password" autocomplete="new-password">
+                            <details open>
+                                <summary id="hints-repeat-password" class="hints" aria-expanded="false" aria-controls="hint-list-repeat-password">
+                                    Suggerimenti Ripeti <span lang="en">Password</span>
+                                </summary>
+                                <ul class="suggestions-list" id="hint-list-repeat-password" aria-labelledby="hints-repeat-password">
+                                    <li id="equal-passwords">Le <span lang="en">password</span> coincidono</li>
+                                </ul>
+                            </details>
+                            [repeat-password-error]
+                        </div>
+                        <div class="button-container">
+                            <button id="submit-register" class="bottoni-rossi" type="submit" name="submit-sign-up">Registrati</button>
+                        </div>
+
+                    </fieldset>
+                    <div id="to-login">
+                        <h4>Hai gi&agrave; un <span lang="en">Account</span>?</h4>
+                        <p class="privacy-area">Se sei gi&agrave; registrato:</p> 
+                        <p id="register"><a href="login.php[reference-product][reference-tasting]">ACCEDI AL TUO <span lang="en">ACCOUNT</span></a></p>
+                    </div>
+                </form>
+        </main>
+        <footer>
+            <p class="torna-su"><a href="#return">Torna su</a></p>
+
+            <p>
+                <a href="https://validator.w3.org/check?uri=referer">
+                    <img src="assets/img/loghi/html5.png" alt="HTML5 Valido!">
+                </a>
+            </p>
+            
+            <p>&copy; 2025 Gastronomia Cuochi per Caso - Tutti i diritti sono riservati</p>
+
+            <p>
+                <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                    <img src="assets/img/loghi/css.png" alt="CSS Valido!">
+                </a>
+            </p>
+
+            <p class="new-line">Le immagini presenti su questo sito sono state generate con l'aiuto di intelligenza artificiale.</p>
+        </footer>
+    </body>
+</html>
