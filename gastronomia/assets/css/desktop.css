@@ -1,0 +1,2735 @@
+*,
+*::after,
+*::before {
+    padding: 0;
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    line-height: 1.5;
+    box-sizing: border-box;
+}
+
+:root {
+    /*COLORI*/
+    --bgcolor: #FAF4ED;
+    --title_color: #FAF4ED;
+    --txtcolor: #2C1C18;
+    --errorcolor: #7C0A01;
+
+    --buttoncolor_rosso: #73142F;
+    --buttoncolor_rosso_hover: #991d40;
+    
+    --buttoncolor_nero: #2C1C18;
+    --buttoncolor_nero_hover: #494140;
+
+    --herelinkcolor: #000638;
+    --herelinkcolor_hover: #0f1657;
+
+    --headerbgcolor: #73142F;
+    --secondaryelementcolor: #B8D86C;
+
+    --hintsuccess: #1b5021;
+    
+    --linkcolor: #FAF4ED;
+    --visitedcolor: #F3FF00;
+    /*
+    
+    --visitedcolor: #FF9900;
+    */
+}
+
+/*  
+    ===============================
+            GENERALE PAGINA
+    ===============================
+*/
+
+html{
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body{
+    background-color: var(--bgcolor);
+    overflow-x: hidden;
+    height: 100%;
+}
+
+.inline{
+    display: inline;
+}
+
+header{
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(../img/header.webp);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+
+    background-color: black;
+}
+
+header h1{
+    font-size: 5em;
+    padding-top: 2.5em;
+    margin-bottom: -0.1em;
+}
+
+header h2.header_text{
+    font-size: 2em;
+    padding-bottom: 6em;
+    font-weight: normal;
+    margin: 0rem;
+}
+
+header .header_text{
+    text-align: center;
+    color: var(--title_color);
+}
+
+.hidden_header{
+    background-image: none;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.hidden_header .header_text, .hidden_testo{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    white-space: nowrap;
+    border: 0;
+}
+
+div#header{
+    width: 100%;
+}
+
+a{
+    color:var(--linkcolor);
+    text-decoration: underline;
+    text-align: center;
+}
+
+a:visited,
+a.bottoni-rossi:visited{
+    color: var(--visitedcolor);
+}
+
+h1#title{
+    font-size: 4em;
+    color: var(--bgcolor)
+}
+
+h2, h3{
+    margin: 1rem;
+    font-size: 2em;
+    color: var(--txtcolor);
+    text-align: center;
+    overflow-wrap: break-word;
+}
+
+h4{
+    font-size: 1.6em;
+    text-align: center;
+}
+
+h3.left,
+h4.left {
+    margin: 0;
+    font-size: 1.6em;
+    text-align: left;
+}
+
+h5 {
+    font-size: 1.4em;
+}
+
+p{
+    font-size: 1.1em;
+}
+
+p#title{
+    margin-bottom: 2em;
+    font-size: 1.3em;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a.bottoni-link:focus-visible{
+  outline: 2px solid black;
+  outline-offset: 2px;
+}
+
+p.new-line{
+    display: block;
+    margin: 0.1em 0;
+    padding: 0;
+}
+
+/*  
+    ===============================
+        AIUTI ALLA NAVIGAZIONE 
+    ===============================
+*/
+
+.navigation ul {
+    list-style-type: none;
+}
+
+.a_navigation{
+    position: absolute;
+    text-indent: -999em;
+    background-color: var(--headerbgcolor);
+}
+
+.a_navigation:focus{
+    position: absolute;
+    text-indent: 0;
+    background-color: var(--headerbgcolor);
+    text-align: center;
+
+    margin: auto;
+    top: 10em;
+    left: 1em;
+}
+
+/*  
+    ===============================
+            TOP NAVBAR 
+    ===============================
+*/
+.navbar_top{
+    background-color: var(--headerbgcolor);
+    color: var(--title_color);
+    display: inline-flex;
+    overflow: hidden;
+    position: relative;
+
+    top: 0;
+    width: 100%;
+    padding-top: 0.2em;
+    padding-bottom: 0.2em;
+
+    margin-bottom: 0;
+}
+
+/*  
+    ===============================
+            LOGO MENU 
+    ===============================
+*/
+
+.hidden {
+    text-indent: -999em;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.logo-accessibile{
+    background-image: url("../img/loghi/logo_colori_lato_scritta_bianca.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+
+    color: white;
+
+    margin-left: 0.5em;
+    width: 5em;
+    height: 2em;
+
+    margin-top: 0.2em;
+    margin-bottom: 0.2em;
+}
+
+/*  
+    ===============================
+            MENU 
+    ===============================
+*/
+#menu {
+    list-style: none;
+    margin-left: auto;
+    display: inline-flex;
+    padding: .3em 1.5em;
+    justify-content: end;
+    flex-direction: row;
+    gap: 1em;
+
+    text-align: center;
+}
+
+#menu li {
+    padding: 0.2em 0.6em;
+    color: var(--linkcolor);
+    align-self: center;
+}
+
+#menu a {
+    text-align: center;
+    display: inline-block;
+    min-height: 44px;
+    line-height: 44px;
+}
+
+#menu li#here {
+    color: var(--title_color);
+    background-color: var(--herelinkcolor);
+    border-radius: 2em;
+    padding: 0.4em 0.6em;
+    pointer-events: none;
+    border: 1px solid var(--title_color);
+}
+
+/* === MENU AD HAMBURGER === */
+
+#menu-button{
+    background-color: var(--headerbgcolor);
+}
+
+#menu-button{
+    position: absolute;
+    margin: -9999em;
+}
+
+/*
+
+==== TICK PER LINK VISITATI ====
+
+#menu a.visited-link::after {
+  content: "✓";
+  margin-left: 3px;
+  color: var(--visitedcolor);
+}
+
+@media screen and (max-width: 950px) {
+    #menu {
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    nav.navbar_top {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5em;
+    }
+
+    #menu li {
+        padding: 0.5em 0;
+    }
+}
+*/
+
+/*  
+    ===============================
+            BREADCRUMB 
+    ===============================
+*/
+#breadcrumb {
+    color: var(--title_color);
+    background-color: var(--headerbgcolor);
+
+    width: 100%;
+    position: relative;
+
+    border-top: 1px solid var(--title_color);
+}
+
+header #breadcrumb p{
+    font-size: 1.1em;
+    text-align: left;
+
+    padding-left: 1em;
+    padding-top: 0.2em;
+    padding-bottom: 0.2em;
+}
+
+/*  
+    ===============================
+            FOOTER 
+    ===============================
+*/
+
+footer {
+    background-color: var(--txtcolor);
+    color: var(--bgcolor);
+
+    padding: 1.2em;
+    text-align: center;
+
+    display: inline-block;
+    width: 100%;
+}
+
+footer p{
+    display: inline-block;
+    margin: auto 0.5em;
+}
+
+footer img {
+    height: 2em;
+    width: auto;
+    vertical-align: middle;
+}
+
+footer .torna-su {
+    display: block;
+    margin-top: 0.5em;
+    margin-bottom: 1em;
+}
+
+/*
+=====================================================================================================================================================
+===============================                           CONTENUTI PAGINE                            ===============================================
+=====================================================================================================================================================
+*/
+
+.section-divider {
+    border: none;
+    height: 2px;
+    background-color: black;
+    width: 100%;
+}
+
+.section-divider-small{
+    
+    margin: 0 auto;
+    margin-top: 2em;
+
+    height: 2px;
+    background-color: black;
+
+    width: 40%;
+}
+
+.section-title{
+    text-align: center;
+    font-weight: bold;
+    font-size: 2em;
+    padding-top: 0.1em;
+}
+
+.section-title-sub{
+    margin-top: 0.8em;
+    margin-bottom: 1rem;
+}
+
+.section-descrizione{
+    font-size: 1.2em;
+    text-align: center;
+
+    padding-left: 2em;
+    padding-right: 2em;
+}
+
+input {
+    font-size: 1em;
+}
+
+/* --- FORM BIANCHI --- */
+
+form.form-bianco{
+    width: 90%;
+    margin: 0 auto 2em auto;
+
+    justify-content: center;
+    align-items: center;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: white;
+    
+    border: 2px solid black;
+    border-radius: 0.5em;
+}
+
+form.form-bianco fieldset{
+    width: 90%;
+    border: none;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 0.5em;
+
+    padding: 0.5em;
+}
+
+form.form-bianco legend{
+    text-align: center;
+    padding-top: 0.5em;
+
+    font-weight: bold;
+    font-size: 1.7em;
+}
+
+form.form-bianco .form-label,
+form.form-bianco h3,
+form.form-bianco h4{
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+form.form-bianco .form-label::after,
+form.form-bianco h3::after,
+form.form-bianco h4::after{
+    content: ":";
+}
+
+form.form-bianco small{
+    text-align: center;
+    margin-bottom: 0.5em;
+}
+
+form.form-bianco input,
+form.form-bianco textarea,
+#change-logo{
+    padding: 0.5em;
+    border: 1px solid #aaa;
+    border-radius: 0.5em;
+    border: 2px solid var(--txtcolor);
+    text-align: center;
+}
+
+form.form-bianco textarea{
+    font-size: 1em;
+    resize: none;
+    height: 100px;
+    border: 3px solid var(--txtcolor);
+}
+
+form.form-bianco textarea:hover,
+form.form-bianco input:hover,
+input#searching-bar:hover, 
+select#select-for:hover{
+    outline: 2px solid var(--headerbgcolor);
+}
+
+form.form-bianco#login-user,
+form.form-bianco#register-form,
+form.form-bianco#change-personal-info,
+form.form-bianco#change-password-email,
+form.form-bianco#delete-account{
+    margin-top: 1em;
+    width: 70%;
+}
+
+form.form-bianco#filter-content{
+    margin-top: 0;
+    width: 90%;
+}
+
+form.form-bianco label{
+    text-align: center;
+    font-weight: bold;
+}
+
+form.form-bianco label::after{
+    content: "";
+}
+
+#change-personal-info label,
+#change-password-email label{
+    display: block;
+}
+
+/* === BOTTONI === */
+
+.bottoni-neri,
+.bottoni-rossi,
+.bottoni-link{
+    border-radius: 1em;
+    
+    border: 1px solid var(--txtcolor);
+
+    text-decoration: none;
+
+    font-size: 1em;
+
+    margin: 10px 0 10px 0;
+    padding: 0.5em 1em;
+
+    text-align: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+    cursor: pointer;
+}
+
+a.bottoni-rossi{
+    color: white;
+}
+
+.bottoni-rossi{
+    background-color: var(--buttoncolor_rosso);
+    color: var(--title_color);
+}
+
+.bottoni-rossi:hover{
+    background-color: var(--buttoncolor_rosso_hover);
+    opacity: 0.9;
+}
+
+.bottoni-link{
+    background-color: var(--buttoncolor_rosso);
+    color: var(--linkcolor);
+
+    text-decoration: underline;
+}
+
+.bottoni-link:hover{
+    background-color: var(--buttoncolor_rosso_hover);
+    opacity: 0.9;
+}
+
+.bottoni-neri{
+    background-color: var(--buttoncolor_nero);
+    color: var(--title_color);
+    text-decoration: none;
+}
+
+.bottoni-neri:hover{
+    background-color: var(--buttoncolor_nero_hover);
+    opacity: 0.9;
+}
+
+.button-container{
+    justify-content: center;
+    width: 100%;
+
+    display: flex;
+
+    text-align: center;
+    gap: 1em;
+}
+
+.button-container button,
+.button-container .bottoni-link,
+.button-container .bottoni-neri,
+.button-container .bottoni-rossi{
+    width: 8.5em;
+    min-width: 6.7em;
+}
+
+/* Container Bottoni pagina prodotti */
+.button-container#vertical{
+    flex-direction: column;
+    align-items: center;
+    gap: 0em;
+}
+
+/* Container visualizza prodotto degustazione */
+.button-container#degustazione-visualprodotto{
+    justify-content: left;
+}
+
+#vertical button{
+    width: 9em;
+}
+
+.promo-button{
+    padding: 0.8em 2em;
+    border-radius: 1em;
+
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.promo-button#link-degustazione{
+    background-color: var(--herelinkcolor);
+    border: 1px solid var(--bgcolor);
+}
+
+.promo-button#link-degustazione:hover{
+    background-color: var(--herelinkcolor_hover);
+    opacity: 0.9;
+}
+
+/* === BOTTONI AVANTI INDIETRO === */
+a#prev{
+    float: left;
+}
+
+a#next{
+    float: right;
+}
+
+a#prev, a#next, img#prev, img#next{
+    width: 4em;
+    text-align: center;
+}
+
+/*  
+    ===============================
+            PAGINA HOME 
+    ===============================
+*/
+
+ul.products, ul#best-products{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    padding: 1.5rem;
+    border: 0.5rem;
+    color: #FFFFFF;
+
+    list-style: none;
+}
+
+ul#best-products{
+    margin: 1rem 2rem;
+}
+
+li.new{
+    flex: 1 1 calc(25% - 1em);
+    min-width: 255px;
+    max-width: 40%;
+    display: flex;
+    flex-direction: column;
+}
+
+li.new article{
+    flex: 1;
+    margin: 1em;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    justify-content: flex-start;
+    align-items: center;
+    color: var(--txtcolor);
+    border-radius: 0.9em;
+    transition: .4s;
+    gap: 1em;
+    box-shadow: 0 1em 2em rgba(0, 0, 0, 0.25),
+                0 0.8em 0.8em rgba(0, 0, 0, 0.22);
+}
+
+li.new article a{
+    display: block;
+    text-align: center;
+    padding: 1em;
+    border: 0;
+    border-bottom-left-radius: 0.72em;
+    border-bottom-right-radius: 0.72em;
+    background-color: var(--headerbgcolor);
+    width: 100%;
+    flex: 1 0 auto;
+    margin-top: auto;
+    flex-shrink: 0;
+}
+
+/* === BOX PROMOZIONALE CON BOTTONE === */
+
+.promo-box{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    padding: 3em;
+    flex-wrap: wrap;
+    background-color: var(--secondaryelementcolor);
+}
+
+.promo-text{
+    max-width: 80%;
+    margin-right: 1em;
+    margin-bottom: 1.5em;
+}
+
+.promo-text p{
+    font-size: 1.5em;
+}
+
+.promo-text h3.promo-domanda{
+    margin: 0;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+    font-size: 2em;
+}
+
+/* === BOX CATEGORIE PRODOTTI === */
+#categorie{
+    margin-bottom: 3em;
+    text-align: center;
+}
+
+.categoria-grid{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5em;
+    margin-top: 1em;
+}
+
+.categoria-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 250px;
+    padding: 1em;
+    background-color: white;
+    border-radius: 12px;
+    text-decoration: underline;
+    color: var(--txtcolor);
+
+    transition: .4s;
+    box-shadow: 0 0.3em 0.3em rgba(0, 0, 0, 0.25),
+                0 0.3em 0.3em rgba(0, 0, 0, 0.22);
+}
+
+.categoria-box:hover {
+    transform: translate(0, -0.4em );
+    box-shadow: 0 0.2em 0.4em rgba(0, 0, 0, 0.16),
+                0 0.2em 0.4em rgba(0, 0, 0, 0.24);            
+}
+
+a.categoria-box:visited{
+    color: var(--headerbgcolor);
+    text-decoration: underline var(--headerbgcolor);
+}
+
+.categoria-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 0.5em;
+}
+
+.categoria-box span {
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+/* === BOX DEGUSTAZIONI === */
+#degustazioni-home {
+    position: relative;
+
+    background-image: url(../img/tavola-degustazioni.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: var(--title_color);
+    overflow: hidden;
+
+    background-color: var(--headerbgcolor);
+}
+
+#degustazioni-home::before{
+    content: "";
+    
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background-color: var(--headerbgcolor);
+    opacity: 0.9;
+
+    z-index: 0;
+}
+
+#degustazioni-home > * {
+    position: relative;
+    z-index: 1;
+}
+
+#degustazioni-home h2{
+    margin-top: 0;
+    padding-top: 1em;
+    color: var(--title_color);
+}
+
+#degustazioni-home p{
+    font-size: 1.5em;
+}
+
+#degustazioni-home ul{
+    list-style: none;
+    padding: 30px;
+}
+
+#degustazioni-home ul li{
+    font-size: 1.3em;
+    position: relative;
+    padding-left: 30px;
+    padding-top: 5px;
+}
+
+#degustazioni-home ul li::before{
+    content: "";
+    position: absolute;
+
+    left: 0;
+    top: 5px;
+    width: 25px;
+    height: 25px;
+
+    background-image: url('../img/icone/forchettacoltello-white.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+#degustazioni-home .promo-box{
+    background-color: transparent;
+    padding-top: 0;
+}
+
+/* === BOX RECENSIONI CLIENTI === */
+.recensioni{
+    background-color: var(--secondaryelementcolor);
+    margin: 0;
+}
+
+.recensioni h2{
+    margin: 0;
+    padding-top: 1rem;
+}
+
+.recensione-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    padding: 2.5rem 0 1rem 0;
+    align-items: stretch;
+}
+
+.recensione-card{
+    flex: 0 1 260px;
+    min-width: 230px;
+    scroll-snap-align: start;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    background-color: var(--bgcolor);
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    padding: 1.5rem;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    margin: 1.5em 0;
+}
+
+.singleproduct .recensione-container .recensione-card{
+    background-color: white;
+}
+
+.recensione-foto{
+    width: 80px;
+    height: 80px;
+
+    border-radius: 50%;
+    background-color: #999;
+
+    overflow: hidden;
+    margin-top: -50px;
+    margin-bottom: 0.5rem;
+
+    border: 3px solid white;
+}
+
+.recensione-foto img{
+    width: 100%;
+    height: 100%;
+    
+    object-fit: cover;
+    object-position: center;
+}
+
+.recensione-contenuto{
+    text-align: center;
+}
+
+.recensione-cliente{
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+h4.recensione-prodotto{
+    font-size: 1.4em;
+}
+
+.recensione-data{
+    font-size: 0.85rem;
+    font-style: italic;
+    margin: -0.25rem 0 0.5rem 0;
+}
+
+.recensione-testo{
+    font-size: 1rem;
+    line-height: 1.4;
+    margin: 0.5rem 0;
+
+    overflow-wrap: break-word;
+}
+
+.recensione-prodotto{
+    margin-top: 1em;
+    font-weight: bold;
+}
+
+.recensione-valutazione{
+    font-weight: bold;
+    color: var(--errorcolor);
+    margin-top: 0.5rem;
+}
+
+
+/*  
+    ===============================
+            PAGINA PRODOTTI 
+    ===============================
+*/
+@media (min-width: 768px) {
+    #filter-toggle {
+        display: block;
+        border: 0;
+    }
+    #filter-toggle > summary {
+        display: none;
+    }
+    /*
+    #filter-toggle[open] > form#filter-content {
+        display: block;
+    }
+    */
+}
+
+div#list-content{
+    margin: 0 1em;
+    display: flex;
+    justify-content: space-between;
+}
+
+aside#filter{
+    display:flex;
+    flex-direction: column;
+    min-width: 25%;
+}
+
+div.filters{
+    padding: 0.8em;
+    display: flex;
+    flex-direction: column;
+}
+
+div.filters input{
+    margin: 1em 0 0 0;
+    width: 10%;
+    min-height: 1em;
+}
+
+div.filters p{
+    text-align: center;
+}
+
+input#price, input#grade{
+    width: 100%;
+    padding: 0;
+}
+
+input#price{
+    min-height: 44px;
+}
+
+section#show-products{
+    width: 75%;
+    box-sizing: border-box;
+    margin-bottom: 0.5em;
+    margin-left: 2.5em;
+}
+
+form#search, form#other-filters{
+    margin: 1em 0 1em 1em;
+    padding: 0 0.7em 0 0;
+}
+
+form#other-filters{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form#other-filters label{
+    margin: 0.5em 1em;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+select#select-for{
+    border: 2px solid black;
+    padding: 0.3em;
+}
+
+input#searching-bar, select#select-for{
+    border-radius: 0.5em;
+    min-height: 3.5vh;
+    font-size: 1.1em;
+    padding: 0.4em;
+    border: 3px solid var(--txtcolor);
+}
+
+form#search{
+    display: flex;
+    align-items: flex-start;
+    justify-content: left;
+    gap: 1em;
+}
+
+input#searching-bar{
+    width: 90%;
+}
+
+button#search-submit{
+    background-image: url(../img/icone/cerca.svg);
+    height: 45px;
+
+    aspect-ratio: 1 / 1;
+
+    align-self: center;
+    background-size: contain;
+    cursor:pointer;
+
+    border-radius: 0.5em;
+    border: 3px solid var(--txtcolor);
+}
+
+button#search-submit:hover{
+    outline: 4px solid var(--headerbgcolor);
+}
+
+ul.list{
+    overflow: hidden;
+    display: flex;
+    padding: 0.7em;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: var(--bgcolor);
+    width: 100%;
+}
+
+li.product-brochure {
+    display: flex;
+    flex-direction: column;
+    width: 37.5%;
+    margin: 0 0.5em 1em 0.5em;
+    padding: 0;
+    background-color: white;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--txtcolor);
+    text-align: center;
+    border-radius: 0.9em;
+    transition: .4s;
+    box-shadow: 0 1em 2em rgba(0, 0, 0, 0.25),
+                0 0.8em 0.8em rgba(0, 0, 0, 0.22);
+}
+
+li.product-brochure:hover,
+li.new article:hover,
+li.userprofile-brochure:hover{
+    transform: translate(0, -0.4em );
+    box-shadow: 0 0.2em 0.4em rgba(0, 0, 0, 0.16),
+                0 0.2em 0.4em rgba(0, 0, 0, 0.24);
+}
+
+li.product-brochure img,
+.userprofile-brochure-content img,
+ul.products img,
+ul#best-products img{
+    max-width: 65%;
+    max-height: 65%;
+
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+
+    aspect-ratio: 1;
+
+    margin: 1em 0;
+    border-radius: 0.72em;
+}
+
+li.product-brochure a,
+li.product-brochure form button{
+    background-color: var(--headerbgcolor);
+    width: 100%;
+
+    margin-top: 1.5em;
+
+    border: 0;
+    border-bottom-left-radius: 0.72em;
+    border-bottom-right-radius: 0.72em;
+    height: 100%;
+    display: block;
+    text-align: center;
+    padding: 1em;
+    bottom: 0;
+}
+
+h3.product-name, h4.product-name{
+
+    display: flex;
+    align-items: center;
+
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 0.8em;
+
+    min-height: 3em;
+
+    padding: 0 1em;
+}
+
+.product-brochure-bold{
+    font-weight: bold;
+}
+
+.product-brochure-bold::after{
+    content: ":";
+}
+
+form#product-pages{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1.5em 0;
+    gap: 1.5em;
+}
+
+form#product-pages button{
+    width: 5em;
+    height: 5em;
+    background-size: contain;
+    border: 0;
+    border-radius: 50%;
+    text-indent: -9999rem;
+    transition: transform .2s;
+    cursor: pointer;
+    background-repeat: no-repeat;
+}
+
+form#product-pages button#prev{
+    background-image: url(../img/icone/back.svg);
+}
+
+form#product-pages button#next{
+    background-image: url(../img/icone/next.svg);
+}
+
+form#product-pages p{
+    color: var(--txtcolor);
+    font-size: 1.5em;
+}
+
+/*  
+    ===============================
+            PAGINA CHI SIAMO
+    ===============================
+*/
+
+#descrizione-storia-iniziale{
+    text-align: left;
+}
+
+#storia{
+    margin-bottom: 3em;
+}
+
+#storia .section-divider{
+    border: none;
+    height: 3px;
+    background-color: var(--headerbgcolor);
+    width: 25%;
+    margin: 2.5em auto;
+}
+
+/* GASTRONOMIA - STORIA PRIMA */
+#storia-old {
+    display: flex;
+    align-items: center;
+    gap: 2em;
+    margin: 2.5em;
+}
+
+/* GASTRONOMIA - STORIA NUOVA */
+#storia-oggi{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 2em;
+    margin: 2.5em;
+}
+
+/* GASTRONOMIA - STORIA IN COMUNE */
+#storia-old img, #storia-oggi img{
+    width: 35%;
+    height: auto;
+    object-fit: cover;
+
+    border-radius: 0.5em;
+    border: 1px solid black;
+}
+
+#storia-old .testo, #storia-oggi .testo {
+    width: 65%;
+    display: flex;
+
+    flex-direction: column;
+    justify-content: center;
+
+    align-items: flex-start;
+}
+
+#storia-old .testo h3, #storia-oggi .testo h3{
+    width: 100%;
+    color: var(--txtcolor);
+
+    text-align: center;
+    margin: 0 0 20px 0;
+}
+
+#storia-old .testo p, #storia-oggi .testo p{
+    
+    font-size: 1.2em;
+    margin: 0;
+}
+
+#chef-section-title{
+    margin: 0;
+    color: var(--title_color);
+
+    z-index: 1;
+}
+
+#chisiamo-chef{
+    background-image: url("../img/cucina.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+
+    background-color: var(--txtcolor);
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 3em;
+}
+
+#chisiamo-chef::before{
+    content: "";
+    
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background-color: var(--txtcolor);
+    opacity: 0.8;
+    z-index: 0;
+}
+
+#chef-container{
+    margin: 3em;
+    display: flex;
+    gap: 3em;
+    flex-wrap: wrap;
+    justify-content: center;
+    z-index: 1;
+}
+
+#chisiamo-chef article {
+    background-color: var(--headerbgcolor);
+    border: 1.5px solid black;
+    border-radius: 0.5em;
+
+    padding: 20px;
+    flex: 1 1 300px;
+
+    text-align: left;
+}
+
+#chisiamo-chef article h3 {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 15px;
+
+    color: var(--bgcolor);
+}
+
+.chef-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    flex-direction: row;
+
+    border: none;
+}
+
+.chef-content img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 0.5em;
+}
+
+.chef-content div {
+    max-width: 100%
+}
+
+.chef-content p {
+    color: var(--title_color);
+
+    text-align: start;
+
+    display: block;
+    margin: 0;
+}
+
+.chef-content a {
+    display: inline-block;
+    min-height: 44px;
+    line-height: 44px;
+    margin-top: 25px;
+}
+
+.chef-content-descrizione{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+form#advice-form label{
+    margin-top: -2.5em;
+}
+
+form#advice-form{
+    margin-top: 2em;
+}
+
+form#advice-form textarea{
+    height: 20vh;
+}
+
+#chisiamo-info{
+    background-color: var(--secondaryelementcolor);
+
+    padding: 1.5em 5em;
+
+    text-align: center;
+    color: var(--txtcolor);
+}
+
+#chisiamo-info h2{
+    margin-top: 0em;
+}
+
+#chisiamo-info h3{
+    margin-top: 1em;
+}
+
+#chisiamo-info h2,
+#chisiamo-info h3 {
+    margin-bottom: 0.5em;
+    color: var(--txtcolor);
+}
+
+#chisiamo-info p {
+    line-height: 1.6;
+    font-size: 1.1rem;
+    margin-bottom: 0.5em;
+}
+
+.chisiamo-bold {
+    font-weight: bold;
+}
+
+/*DA METTERE NEL MOBILE*/
+
+@media screen and (max-width: 767px) {
+    #chisiamo-info {
+        padding: 2em 3em;
+    }
+
+    #chisiamo-info p {
+        font-size: 1rem;
+    }
+}
+
+/*  
+   =============================================
+    PAGINA AREA RISERVATA, LOGIN, REGISTRAZIONE 
+   =============================================
+*/
+
+.block{
+    display: block;
+}
+
+.width{
+    width: 100%;
+}
+
+#sub-title, form.privacy-area h3{
+    text-align: center;
+    margin-top: 1em;
+}
+
+form.privacy-area label, fieldset.user-form {
+    text-align: left;
+    font-weight: bold;
+    margin-top: 1em;
+}
+
+form.privacy-area h3{
+    margin-bottom: 2em;
+}
+
+form.privacy-area fieldset{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form.privacy-area div{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form.privacy-area input , fieldset.user-form input{
+    margin: 1em;
+    width: 75%;
+    border-radius: 0.5em;
+    border: 3px solid #2C1C18;
+    padding: 0.5em;
+}
+
+#register-form label,
+#login-user label{
+    display: block;
+    margin-bottom: 0.5em;
+}
+
+#login-user div,
+#register-form div,
+#change-personal-info div,
+#change-password-email div{
+    margin-bottom: 1.5em;
+}
+
+#register-form input,
+#change-personal-info input,
+#change-password-email input{
+    width: 100%;
+}
+
+div#to-register,
+div#to-login,
+div.info-sezione{
+    text-align: center;
+    background-color: var(--headerbgcolor);
+
+    width: 100%;
+
+    justify-content: center;
+    align-items: center;
+
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 0;
+}
+
+.info-sezione{
+    border-radius: 0.4em 0.4em 0 0;
+}
+
+div#to-register h4,
+div#to-login h4{
+    color: var(--bgcolor);
+    margin: 1em 0;
+}
+
+div.info-sezione h3{
+    color: var(--bgcolor);
+    margin: 0.5em 0;
+}
+
+div#to-register h4::after,
+div#to-login h4::after{
+    content: "";
+}
+
+p.privacy-area{
+    color: white;
+    height: 100%;
+}
+
+p#register,p#login{ 
+    width: 100%;
+    margin: 1em 0;
+    min-height: 44px;
+    line-height: 44px;
+}
+
+p#register a, p#login a{
+    min-height: 44px;
+    line-height: 44px;
+}
+
+/*  
+    ===============================
+            PAGINE UTENTE 
+    ===============================
+*/
+.right{
+    float: right;
+}
+
+#user-profile-1{
+    padding-left: 1.8em;
+    margin-bottom: 2em;
+}
+
+#user-profile-description,
+#user-profile-saluto{
+    text-align: left;
+    padding-left: 0;
+}
+
+#user-profile-saluto{
+    font-size: 1.5em;
+}
+
+#user-profile-saluto span{
+    font-weight: bold;
+}
+
+div#favorites{
+    display: flex;
+    margin: 1.5em 2em;
+    justify-content: center;
+    align-items: center;
+}
+
+/* USER PROFILE - GENERAL INFO */
+#user-info{
+    display: flex;
+    align-items: center;
+
+    background: white;
+    padding: 15px 20px;
+
+    margin: 0 auto;
+
+    max-width: 500px;
+
+    border-radius: 0.5em;
+    box-shadow: 0 1em 2em rgba(0, 0, 0, 0.25),
+                0 0.8em 0.8em rgba(0, 0, 0, 0.22);
+
+    border: 2px solid transparent;
+}
+
+.user-avatar{
+    width: 150px;
+    height: 150px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
+    border: 2px solid var(--buttoncolor_nero);
+}
+
+#general-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#general-info dl{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#general-info dt,
+#general-info dd{
+    font-size: 1.1rem;
+}
+
+#general-info dt::after{
+    content: ": ";
+}
+
+#general-info dt:not(:first-of-type){
+    font-weight: bold;
+    width: 50%;
+}
+
+#general-info dd:not(:first-of-type){
+    width: 50%;
+}
+
+#general-info dl dt:first-of-type{
+    position: absolute;
+    text-indent: -999em;
+}
+
+#general-info dl dt:nth-of-type(2){
+    margin-top: 1em;
+}
+
+#general-info dl dd:nth-of-type(2){
+    margin-top: 1em;
+}
+
+#general-info dt dd{
+    display: inline-block;
+}
+
+#general-info dd#user-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+
+    width: 100%;
+}
+
+div#favorites{
+    display: flex;
+    flex-direction: column;
+}
+
+ul#favorites-list{
+    display: flex;
+    list-style-type: none;
+    overflow-x: hidden;
+    overscroll-behavior-inline: contain;
+}
+
+div#user-settings{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 1em;
+    padding: 1em;
+}
+
+.nondisponibile{
+    text-align: center;
+    font-weight: bolder;
+    font-size: 1.4em;
+
+    color: var(--errorcolor);
+
+    margin-top: 1em;
+    margin-bottom: 0.7em;
+}
+
+.nondisponibile#nodegustazioni{
+    margin-top: 4em;
+    margin-bottom: 4em;
+}
+
+/* USER PROFILE - SUMMARY */
+#user-profile-summary{
+    width: 80%;
+    margin: 0 auto 2em auto;
+
+    justify-content: center;
+    align-items: center;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: white;
+    
+    border: 2px solid black;
+    border-radius: 0.5em;
+}
+
+#user-profile-sezionipagina{
+    font-size: 1.2em;
+}
+
+/* USER PROFILE - PRODOTTI */
+ul#user-profile-prodotti{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+
+    justify-content: center;
+    padding: 1em;
+
+    max-width: 1500px;
+
+    margin: 0 auto;
+}
+
+#user-profile-prodotti li{
+    flex: 0 0 250px;
+    box-sizing: border-box;
+}
+
+#user-profile-prodotti h4.product-name,
+.userprofile-brochure h5,
+.userprofile-brochure-content h4{
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 0.8em;
+
+    min-height: 3em;
+    display: flex;
+    align-items: center;
+
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+
+    padding: 0;
+}
+
+/* USER PROFILE - DEGUSTAZIONI */
+ul#user-profile-degustazioni-prenotate,
+ul#user-profile-prodotti-prenotati,
+ul#user-profile-recensioni {
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+    align-items: center;
+
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+    gap: 2em;
+
+    list-style-type: none;
+
+    padding-bottom: 2.5em;
+}
+
+.userprofile-brochure{
+    display: flex;
+    flex-direction: column;
+    
+    background: white;
+
+    border-radius: 0.9em;
+
+    width: 280px;
+
+    transition: .4s;
+    box-shadow: 0 1em 2em rgba(0, 0, 0, 0.25),
+                0 0.8em 0.8em rgba(0, 0, 0, 0.22);
+}
+
+.userprofile-brochure-content{
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.userprofile-brochure-content img{
+    margin-top: 0;
+}
+
+.userprofile-brochure dl{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.userprofile-brochure dt{
+  font-weight: bold;
+  width: 45%;
+}
+
+.userprofile-brochure dd{
+    width: 50%;
+}
+
+.userprofile-brochure dt::after{
+    content: ":";
+}
+
+.userprofile-brochure a,
+.userprofile-brochure button {
+    background-color: var(--headerbgcolor);
+    width: 100%;
+    border: 0;
+    border-bottom-left-radius: 0.72em;
+    border-bottom-right-radius: 0.72em;
+    height: 100%;
+    display: block;
+    text-align: center;
+    padding: 1em;
+    bottom: 0;
+}
+
+.userprofile-brochure a:hover,
+.userprofile-brochure button:hover{
+    opacity: 0.9;
+}
+
+.userprofile-brochure.urgent{
+    border-left: 6px solid #f36f3b;
+    box-shadow: 0 1em 2em rgba(244, 162, 97, 0.35),
+                0 0.8em 0.8em rgba(244, 162, 97, 0.25);
+}
+
+.brochure-links{
+    display: flex;
+    width: 100%;
+}
+
+.brochure-links a,
+.brochure-links form {
+    flex: 1;
+}
+
+.brochure-links a,
+.brochure-links form button {
+    display: flex;          
+    justify-content: center;
+    align-items: center;
+    padding: 1em;
+    text-align: center;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.brochure-links form{
+    margin: 0;
+    max-width: 50%;
+}
+
+.brochure-links form button{
+    width: 100%;
+}
+
+.brochure-links .btn-dettagli {
+    border-bottom-left-radius: 0.72em;
+    border-bottom-right-radius: 0em;
+    border-right: 1px solid black;
+
+    margin-top: 0em;
+    max-width: 50%;
+}
+
+.brochure-links .btn-elimina {
+    border-bottom-left-radius: 0em;
+    border-bottom-right-radius: 0.72em;
+    border-left: 1px solid black;
+    color: var(--linkcolor);
+    margin-top: 0em;
+    cursor: pointer;
+    font-size: 1em;
+    text-decoration: underline;
+}
+
+.brochure-links a:hover,
+.brochure-links form button:hover {
+    opacity: 0.9;
+}
+
+.data-passata{
+    color: var(--errorcolor);
+}
+
+/* DA AGGIORNARE */
+
+/* BOTTONI CARICA DI PIU' */
+.load-more {
+
+}
+
+/*  
+    ===================================
+        PAGINA IMPOSTAZIONI UTENTE
+    ===================================
+*/
+#legend-personal-info,#legend-password-info{
+    margin: -2em;
+}
+
+details {
+    margin-top: 0.2em;
+    border: 1px solid #ccc;
+    border-radius: 0.5em;
+    padding: 0;
+    width: 100%;
+    text-align: left;
+}
+
+summary {
+    background-color: #f1f1f1;
+    padding: 8px 8px;
+    font-size: 0.9em;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    outline: none;
+
+    border-radius: 0.5em;
+}
+
+.hints{
+    background-color: #73142F;
+    color: white;
+}
+
+summary::-webkit-details-marker {
+    position: absolute;
+    text-indent: -999em;
+}
+
+summary::after {
+    content: "▼";
+    float: right;
+    transition: transform 0.3s ease;
+    border-radius: 0.4em 0 0.4em 0;
+}
+
+details[open] summary::after {
+    transform: rotate(180deg);
+}
+
+.suggestions-list {
+    padding: 12px 25px 16px;
+    margin: 0;
+    font-size: 1em;
+}
+
+/* Focus visibile anche tramite tastiera */
+summary:focus{
+    box-shadow: 0 0 0 3px #4C0002;
+}
+
+/* Migliora accessibilità visiva */
+@media (prefers-reduced-motion: reduce) {
+    summary::after {
+    transition: none;
+    }
+}
+
+.success-hint{
+    color: var(--hintsuccess);
+}
+
+.fail-hint{
+    color: var(--errorcolor);
+}
+
+#new-logo{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#new-logo img{
+    width: 8em;
+    height: 8em;
+    border-radius: 50%;
+
+    margin-top: 1.5em;
+}
+
+#elimination-buttons{
+    flex-direction: column;
+    align-items: center;
+
+    gap: 0;
+}
+
+#elimination-buttons button{
+    width: 35%;
+}
+
+/*  
+    ===============================
+            PAGINA DEGUSTAZIONE 
+    ===============================
+*/
+
+@media screen and (max-width: 1000px) {
+    .singleproduct,
+    .singledegustazione{
+        flex-direction: column;
+    }
+}
+
+.singledegustazione_main{
+    margin-top: 2em;
+}
+
+.degustazione-card {
+    display: flex;
+
+    background-color: white;
+    border-radius: 0.9em;
+
+    overflow: hidden;
+
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+                
+    margin: 20px auto;
+
+    max-width: 90%;
+}
+
+.degustazione-card img{
+    width: 280px;
+    height: auto;
+    object-fit: cover;
+}
+
+.degustazione-contenuto{
+    flex: 1;
+    padding: 1.5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.degustazione-contenuto h2, .degustazione-contenuto p{
+    margin: 1em 0 1em;
+}
+
+p.degustazione-nondisponibile#degustazione-singola {
+    margin-top: 2em;
+    margin-bottom: 1em;
+}
+
+.degustazione-contenuto p.degustazione-nondisponibile{
+    margin-bottom: 0;
+}
+
+.degustazione-dettagli{
+    margin-top: 0.5em;
+}
+
+.singledegustazione-descrizione p{
+    margin-top: 1em;
+}
+
+.singledegustazione-descrizione .degustazione-dettagli{
+    margin-top: 2.5em;
+}
+
+.persone-nondisponibile{
+    color: var(--errorcolor);
+}
+
+/* === CONTENUTO DEGUSTAZIONE === 
+
+    Alcuni CSS si trovano nella sezione seguente "PAGINA PRODOTTO".
+    Questa scelta è stata effettuata per dare maggiore uniformità al codice CSS e alla grafica del sito
+
+*/
+
+.degustazione-bold{
+    font-weight: bold;
+}
+
+.degustazione-persone::before{
+    background-image: url('../img/icone/persona-nero.svg');
+}
+
+.degustazione-prenotazione::before{
+    background-image: url('../img/icone/calendario-nero.svg');
+}
+
+.degustazione-prezzo::before, #prodotto-prezzo::before{
+    background-image: url('../img/icone/costo-nero.svg');
+}
+
+.degustazione-prodotto::before{
+    background-image: url('../img/icone/descrizione-nero.svg');
+}
+
+.degustazione-prenota{
+    margin-top: 1.5em;
+}
+
+input#data-prenotazione{
+    width: 100%;
+}
+
+form#prenotazione-degustazione #quantita{
+    width: 100%;
+}
+
+/*  
+    ===============================
+            PAGINA PRODOTTO 
+    ===============================
+*/
+.singleproduct_main{
+    margin-top: 2em;
+}
+
+.singleproduct,
+.singledegustazione{
+    display: flex;
+
+    flex-wrap: wrap;
+    flex-direction: column;
+    margin-top: 0.5em;
+    margin-left: 3em;
+    margin-right: 3em;
+
+    gap: 1em;
+}
+#single-product-info{
+    margin-bottom: 1em;
+}
+
+
+p#comment-log,p#reservation-log{
+    margin: 2em 0;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+p#comment-log a,p#reservation-log a{
+    color: var(--headerbgcolor);
+}
+
+p#comment-log a:visited,p#reservation-log a:visited{
+    color: var(--herelinkcolor);
+}
+
+
+.singleproduct-intestazione,
+.singledegustazione-intestazione{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.singleproduct-intestazione h2,
+.singledegustazione-intestazione h2{
+    color: var(--headerbgcolor);
+
+    text-align: left;
+    font-weight: bold;
+    font-size: 2em;
+
+    margin: 0;
+
+    overflow-wrap: break-word;
+}
+
+#singleproduct-stella {
+    background: none;
+    border: none;
+
+    padding: 0;
+    cursor: pointer;
+}
+
+#singleproduct-stella img {
+    width: 40px;
+    height: auto;
+}
+
+.singleproduct h3::before,
+.singledegustazione h3::before{
+    content: "";
+    display: inline-block;
+    position: relative;
+
+    left: 0;
+    margin-right: 0.3em;
+    width: 20px;
+    height: 20px;
+}
+
+.singleproduct h3:not(#reserve-this-product)::before,
+.singledegustazione h3:not(#reserve-this-degustazione)::before{
+    background-size: contain;
+
+    background-image: url('../img/icone/valutazione-nero.svg');
+}
+
+.singleproduct h3::after
+.singledegustazione h3::after{
+    content: ":";
+}
+
+.singleproduct-img,
+.singledegustazione-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.singleproduct-img, .singleproduct-descrizione,
+.singledegustazione-img, .singledegustazione-descrizione{
+    flex: 1 1 300px;
+    padding: 0 1rem 1rem 1rem;
+}
+
+.singleproduct-img img,
+.singledegustazione-img img{
+
+    aspect-ratio: 1/1;
+    width: 600px;
+    height: auto;
+
+    max-width: 90%;
+    max-height: 90%;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 0.72em;
+    border: 1px solid var(--title_color);
+}
+
+.section-singleproduct,
+.section-singledegustazione{
+    height: 5px;
+    background-color: var(--headerbgcolor)
+}
+
+/* === CONTENUTO SINGOLO PRODOTTO e DEGUSTAZIONE === */
+#singleproduct-diete{
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+#singleproduct-diete img{
+    margin-right: 0.8em;
+
+    height: 70px;
+    width: auto;
+}
+
+.diet-label {
+    position: absolute;
+    text-indent: -999em;
+}
+
+.singleproduct-dettagli,
+.degustazione-dettagli{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.singleproduct-dettagli .row,
+.degustazione-dettagli .row{
+    display: flex;
+    align-items: baseline;
+}
+
+.singleproduct-dettagli .row{
+    gap: 2.5em;
+}
+
+.singleproduct-dettagli dt,
+.degustazione-dettagli dt{
+    font-weight: bold;
+    font-size: 1.2em;
+    min-width: max-content;
+    width: 18ch;
+}
+
+.singleproduct-dettagli dt::after,
+.degustazione-dettagli dt::after{
+    content: ":";
+}
+
+.singleproduct-dettagli dd,
+.degustazione-dettagli dd {
+    flex: 1;
+    margin: 0;
+}
+
+#tua-rating::after{
+    content: ":";
+}
+
+#prodotto-ingredienti::before,
+#prodotto-descrizione::before,
+#prodotto-categoria::before,
+#prodotto-valutazione::before,
+#prodotto-prezzo::before,
+.degustazione-prenotazione::before,
+.degustazione-persone::before,
+.degustazione-prezzo::before,
+.degustazione-prodotto::before{
+    content: "";
+    display: inline-block;
+    position: relative;
+
+    left: 0;
+    margin-right: 0.3em;
+    width: 20px;
+    height: 20px;
+
+    background-size: contain;
+}
+
+#prodotto-categoria::before{
+    background-image: url('../img/icone/categoria-nero.svg');
+}
+
+#prodotto-descrizione::before{
+    background-image: url('../img/icone/descrizione-nero.svg');
+}
+
+#prodotto-ingredienti::before{
+    background-image: url('../img/icone/ingredienti-nero.svg');
+}
+
+#prodotto-valutazione::before{
+    background-image: url('../img/icone/star.svg');
+}
+
+#prodotto-prezzo-testo, .prodotto-prezzo-testo{
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+#prodotto-prezzo-unita{
+    font-weight: normal;
+}
+
+#prodotto-nondisponibile,
+#evidenza-nondisponibile,
+.degustazione-nondisponibile
+{
+    text-align: center;
+    font-weight: bolder;
+    font-size: 1.7em;
+
+    color: var(--errorcolor);
+
+    margin-top: 0.8em;
+}
+
+#aggiungi-prenotazione{
+    margin-top: 1em;
+}
+
+form#prenotazione #quantita{
+    width: 100%;
+}
+
+#quantita-unita{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 1em;
+}
+
+label#order-label{
+    display: block;
+}
+
+#data-ritiro{
+    width: 100%;
+}
+
+.descrizione-quantita {
+    font-size: 0.9em;
+    color: #4a4a4a;
+}
+
+
+/* === AREA COMMENTI === */
+
+.singleproduct-rating dt,
+.singleproduct-rating dd {
+    display: inline-block;
+}
+
+.singleproduct-rating {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+.singleproduct-rating dt {
+    font-weight: bold;
+    font-size: 1.2em;
+    min-width: max-content; 
+    margin-right: 1em;      
+}
+
+.singleproduct-rating dt::after {
+    content: ":";
+}
+
+.singleproduct-rating dd {
+    flex: 1;
+}
+
+h3 + .singleproduct-rating {
+    width: 100%;
+    margin-top: 0.5em;
+}
+
+.rating-stars{
+    display: flex;
+    gap: 0.5em;
+}
+
+.rating-stars span{
+    font-size: 1.8em;
+}
+
+.rating input{
+    position: absolute;
+    left: -9999px;
+}
+
+.rating input:focus + label {
+    outline: 2px solid black;
+    outline-offset: 2px;
+}
+
+.rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+}
+
+.rating label {
+    font-size: 2rem;
+
+    color: #1a2c2c;
+    cursor: pointer;
+
+    margin-top: -0.5em;
+    margin-bottom: -0.2em;
+}
+
+.rating input:checked ~ label {
+    color: #B25500;
+}
+
+.rating label:hover,
+.rating label:hover ~ label {
+    color: #B25500;
+}
+
+#elimina-valutazione{
+    flex-basis: 100%;
+    width: 100%;
+    margin: 1rem 0;
+}
+
+#user-comment{
+    height: 20vh;
+    padding: 1em;
+    border-radius: 0.5em;
+}
+
+
+a#pin-comment{
+    background-color: var(--headerbgcolor);
+    margin: 1em auto;
+    border-radius: 0.72em;
+    padding: 0.5em 1em;
+    overflow-wrap: break-word;
+    display: block;
+    text-align: center;
+    max-width: min(80%, 15em);
+}
+
+#more-comments{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1em 0;
+}
+
+.nondisponibile.singolo-prodotto{
+    margin-top: -1.5em;
+}
+
+/*  
+    =================================================================
+            PAGINE AUSILIARIE (CONFERMA-SCELTA E RINGRAZIAMENTI) 
+    =================================================================
+*/
+#confirm-section h2{
+    color: var(--txtcolor);
+}
+
+.ringraziamento h3{
+    color: var(--hintsuccess);
+}
+
+
+#confirm-section h2,
+.ringraziamento h2{
+    text-align: center;
+    font-weight: bold;
+    font-size: 3em;
+    padding-top: 0.2em;
+}
+
+#confirm-section h3,
+.ringraziamento h3{
+    text-align: center;
+    font-weight: bold;
+    font-size: 2em;
+
+    margin: 1rem;
+}
+
+div#information-delete{
+    flex-direction: column;
+}
+
+div#button-return a{
+    width: 15em;
+}
+
+form#delete-choice{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1em;
+}
+
+form#delete-choice button{
+    width: 15em;
+}
+
+/*  
+    ===============================
+        PAGINA RINGRAZIAMENTO 
+    ===============================
+*/
+
+.ringraziamento h2{
+    color: var(--hintsuccess);
+
+    text-align: center;
+    font-weight: bold;
+    font-size: 3em;
+    padding-top: 0.2em;
+}
+
+.ringraziamento h3{
+    color: var(--hintsuccess);
+
+    text-align: center;
+    font-weight: bold;
+    font-size: 2em;
+
+    margin: 1rem;
+}
+
+/*  
+    ===============================
+            PAGINE ERRORI 
+    ===============================
+*/
+
+.error_main h2{
+    color: var(--errorcolor);
+
+    text-align: center;
+    font-weight: bold;
+    font-size: 3em;
+    padding-top: 0.2em;
+}
+
+.error_main h3{
+    color: var(--errorcolor);
+
+    text-align: center;
+    font-weight: bold;
+    font-size: 2em;
+
+    margin: 1rem;
+}
+
+.error_main img,
+.ringraziamento img,
+#confirm-section img{
+    display: block;
+    margin: 0 auto;
+
+    width: auto;
+    height: 400px;
+}
+
+.error-description,
+#ringraziamento-description,
+#delete-choice-warning{
+    color: var(--txtcolor);
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-bottom: 0.5em;
+
+    text-align: center;
+    font-size: 1.5em;
+}
+
+/* === MESSAGGI DI ERRORE */
+
+.error{
+    color: var(--errorcolor);
+    display: block;
+    text-align: center;
+    margin: 0.5em;
+    font-weight: bold;
+}
+
+#sign-error{
+    font-size: 1.5em;
+}
+
+button.not-available{
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.error-left{
+    text-align: left;
+}
+
+#delete-choice-warning{
+    text-align: center;
+    margin: 1em;
+}
+
+/* ================================================= */

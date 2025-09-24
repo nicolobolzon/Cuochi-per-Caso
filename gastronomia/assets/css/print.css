@@ -1,0 +1,308 @@
+@page {
+  margin: 1cm;
+  size: A4;
+}
+
+* {
+  font-family: "Georgia", "Times New Roman", Times, serif;
+  font-size: 12pt;
+  line-height: 1.5;
+  color: black;
+  background-color: white;
+  text-align: justify;
+  text-decoration: none;
+
+  box-shadow: none;
+  border-radius: 0;
+}
+
+body {
+  margin: 2cm;
+}
+
+/* HEADER PRINT LAYOUT */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header h1,
+header p.header_text {
+  display: block ;
+  text-align: center;
+  margin-bottom: 0.1em;
+  font-size: 1.5em;
+  color: black;
+}
+
+#breadcrumb {
+  order: 1;
+  align-self: flex-start;
+  text-align: left;
+  display: block ;
+  margin-top: 1.5em;
+  font-size: 1em;
+  color: black;
+
+  font-style: italic;
+}
+
+h2.section-title,
+h3.section-title {
+  display: block;
+  margin-top: 2em;
+  font-size: 1.2em;
+  color: black;
+}
+
+header nav,
+nav,
+footer,
+aside,
+.navbar_top,
+.promo-box,
+.scroll-btn,
+.a_navigation,
+#menu-button,
+form,
+button,
+select,
+textarea,
+input,
+.hidden,
+.hidden_header,
+.no-print {
+  display: none ;
+}
+
+h1, h2, h3, h4, img {
+  break-inside: avoid;
+  page-break-after: avoid;
+}
+
+p {
+  margin-bottom: 1em;
+}
+
+a:after {
+  content: " [" attr(href) "]";
+  font-size: 0.9em;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1em auto;
+  page-break-inside: avoid;
+}
+
+ul, ol {
+  padding-left: 1.5em;
+  margin-bottom: 1em;
+}
+
+li {
+  margin-bottom: 0.5em;
+}
+
+dt{
+    font-weight: bold;
+}
+
+dt::after{
+    content: ":";
+}
+
+hr{
+  color: black;
+}
+
+.nondisponibile,
+.degustazione-nondisponibile,
+.prodotto-nondisponibile,
+.error {
+  text-align: center;
+  margin-top: 1em;
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+.print-avviso-form {
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* MESSAGGIO PER PAGINA NON STAMPABILE */
+body.no-print-content * {
+  display: none ;
+}
+
+body.no-print-content::before {
+  content: "Questa pagina non è pensata per la stampa.";
+  text-align: center;
+  display: block;
+  margin: 20px;
+  font-size: 1.2em;
+  color: gray;
+}
+
+/* PERSONALIZZAZIONI PER ALCUNE PAGINE SPECIFICHE */
+/* HOME */
+.categoria-grid,
+#best-products,
+.list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+.categoria-grid img,
+li.new img,
+li.product-brochure img {
+  width: 45%;
+}
+
+.categoria-box,
+li.new,
+li.product-brochure,
+li.userprofile-brochure {
+  flex: 0 0 48%;
+  box-sizing: border-box;
+  text-align: center;
+
+  padding: 0.5em;
+
+  border: 0.5px solid gray;
+}
+
+li.new,
+li.product-brochure,
+li.userprofile-brochure{
+  list-style-type: none;
+}
+
+
+.recensione-card{
+  border: 0.5px solid gray;
+  padding: 1em;
+}
+
+/* CHI SIAMO */
+.chef-content img {
+    width: 40%;
+}
+
+/* PRODOTTO SINGOLO */
+.singleproduct-img img{
+  width: 60%;
+  margin: 1em auto;
+}
+
+#singleproduct-diete img {
+  display: none;
+}
+
+.diet-label {
+  display: inline-block;
+  margin-right: 1em;
+  font-weight: bold;
+}
+
+#singleproduct-diete {
+  display: block;
+  margin-bottom: 1em;
+}
+
+.recensione-wrapper,
+.recensione-container,
+.recensione-card {
+  display: block;
+  width: 100%;
+  break-inside: avoid;
+  page-break-inside: auto;
+  margin-bottom: 1em;
+}
+
+.recensione-foto {
+  display: none;
+}
+
+.recensione-prodotto{
+  font-weight: bold;
+}
+
+#tua-rating{
+  margin-bottom: 0em;
+  padding-bottom: 0em;
+}
+
+#tua-rating::after{
+  content: ":";
+}
+
+.singleproduct-rating{
+  border: 0.5px solid gray;
+  padding: 1em;
+  width: 100%;
+
+  margin-bottom: 1em;
+}
+
+.recensione-container::before{
+  content: "Valutazioni inserite degli altri utenti:";
+  font-weight: bold;
+}
+
+/* DEGUSTAZIONI */
+.degustazione-card{
+  text-align: center;
+}
+
+.degustazione-card::after {
+  content: "";
+  display: block;
+  margin: 1em auto;
+  width: 80%;
+  border-bottom: 1px solid #000;
+}
+
+.degustazione-card:last-child::after {
+    content: none;
+  }
+
+.degustazione-card img{
+    width: 50%;
+    margin: 1em auto;
+}
+
+.userprofile-brochure.urgent p{
+  font-style: italic;
+}
+
+/* DEGUSTAZIONE SINGOLA */
+.singledegustazione-img img{
+  width: 60%;
+  margin: 1em auto;
+}
+
+/* USER-PROFILE */
+#user-info img{
+  max-width: 30%;
+}
+
+/* ERRORI e RINGRAZIAMENTI */
+.error_main h2, .ringraziamento h2,
+#confirm-section h2, .error_main h3,
+.ringraziamento h3, #confirm-section h3{
+  text-align: center;
+}
+
+.error_main img,
+.ringraziamento img,
+#confirm-section img{
+  max-width: 50%;
+  margin: 1em auto;
+}
